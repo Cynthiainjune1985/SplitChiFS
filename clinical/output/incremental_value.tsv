@@ -1,0 +1,13 @@
+subset	kind	cohorts	arms	panels	C_clinical	C_panel_alone	C_clinical_plus_panel	delta_C	pct_LR_significant
+stage-adjusted (the quotable subset)	deployed	20	11	20	0.6471	0.6011	0.6846	0.0375	55.0
+stage-adjusted (the quotable subset)	published	19	10	91	0.6599	0.5775	0.6809	0.021	37.4
+stage-adjusted (the quotable subset)	FS-method	20	11	120	0.6471	0.5773	0.6705	0.0234	45.8
+stage-adjusted (the quotable subset)	pathway-4split	16	8	16	0.6564	0.5649	0.6737	0.0173	25.0
+no stage in the baseline	deployed	11	7	11	0.6354	0.6772	0.7122	0.0768	81.8
+no stage in the baseline	published	11	7	53	0.6404	0.6195	0.6815	0.0411	62.3
+no stage in the baseline	FS-method	11	7	66	0.6354	0.644	0.6937	0.0583	71.2
+no stage in the baseline	pathway-4split	8	5	12	0.628	0.6625	0.6976	0.0696	83.3
+all cohorts pooled	deployed	31	15	31	0.6429	0.6281	0.6944	0.0515	64.5
+all cohorts pooled	published	30	14	144	0.6528	0.593	0.6811	0.0284	46.5
+all cohorts pooled	FS-method	31	15	186	0.6429	0.601	0.6787	0.0358	54.8
+all cohorts pooled	pathway-4split	24	12	28	0.6442	0.6067	0.6839	0.0397	50.0

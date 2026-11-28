@@ -1,0 +1,6 @@
+arm	cohort	status	n	src	pct_age	pct_male	pct_stage	pct_grade
+LIHC	GSE14520	curated from supplement	221.0	geo-suppl:GSE14520_Extra_Supplement	100.0	100.0	99.0	0.0
+STAD	GSE15459	curated from supplement	192.0	geo-suppl:GSE15459_outcome.xls	100.0	100.0	100.0	0.0
+OV	GSE26712	journal supplement only		Bonome 2008 Cancer Res suppl. table (series matrix has debulking status only, deliberately unused -- see module docstring)				
+PAAD	GSE71729	journal supplement only		Moffitt 2015 Nat Genet suppl. table S1				
+STAD	GSE62254	journal supplement only		Cristescu 2015 Nat Med (ACRG) suppl. appendix				
