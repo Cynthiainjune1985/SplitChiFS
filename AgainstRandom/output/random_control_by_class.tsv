@@ -1,0 +1,7 @@
+class	panels	arms	beat_null	median_p	mean_C	frac_beat
+FS-method	114	19	29.0	0.138	0.6086412280701754	0.254
+deployed (canonical)	19	19	9.0	0.052	0.6329684210526316	0.474
+other (non-canonical ours / unlabelled)	16	9	5.0	0.119	0.62969375	0.312
+pathway-4split	24	18	5.0	0.389	0.5987041666666667	0.208
+published	87	18	15.0	0.316	0.5918632183908046	0.172
+RANDOM draws (per-arm mean)	9500	19			0.5761631578947369	
