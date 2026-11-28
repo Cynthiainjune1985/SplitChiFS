@@ -1,0 +1,47 @@
+arm	cohort	status	keys_seen
+BLCA	GSE13507	curated (cached)	
+BLCA	GSE31684	curated (cached)	
+BLCA	GSE32894	curated (cached)	
+BRCA	GSE20685	curated (cached)	
+BRCA	GSE42568	curated (cached)	
+BRCA	METABRIC	already present	
+BRCA	SCAN_B_GSE96058	already present	
+CESC	GSE44001	curated (cached)	
+CESC	GSE52903	curated (cached)	
+COADREAD	GSE17536	curated (cached)	
+COADREAD	GSE39582	curated (cached)	
+GBM	GSE13041	curated (cached)	
+GBM	GSE7696	curated (cached)	
+GBM	GSE83300	curated (cached)	
+HNSC	GSE41613	curated (cached)	
+HNSC	GSE65858	curated (cached)	
+KIRC	CPTAC	curated (cached)	
+KIRC	EMTAB1980	not a GEO series	
+KIRC	GSE29609	curated (cached)	
+LGG	CGGA_325	curated (cached)	
+LGG	CGGA_693	curated (cached)	
+LGG	EORTC_GSE107850	curated (cached)	
+LGG	Gravendeel	not a GEO series	
+LGG	Rembrandt	not a GEO series	
+LIHC	GSE14520	curated (cached)	
+LIHC	ICGC_LIRI	not a GEO series	
+LUAD	GSE30219	already present	
+LUAD	GSE31210	cohort empty upstream	
+LUAD	GSE68465	already present	
+LUSC	GSE30219_SQC	curated (cached)	
+LUSC	GSE37745_SQC	curated (cached)	
+LUSC	GSE73403	curated (cached)	
+OV	GSE17260	curated (cached)	
+OV	GSE26712	no usable fields	status; surgery outcome; survival years; tissue
+OV	GSE30161	curated (cached)	
+OV	GSE32062	curated (cached)	
+PAAD	GSE62452	curated (cached)	
+PAAD	GSE71729	no usable fields	sample type
+PAAD	PACA_AU	not a GEO series	
+SKCM	GSE19234	curated (cached)	
+SKCM	GSE54467	curated (cached)	
+SKCM	GSE65904	curated (cached)	
+STAD	GSE15459	curated (cached)	
+STAD	GSE62254	no usable fields	patient; tissue
+STAD	GSE84437	curated (cached)	
+UVM	GSE22138	curated (cached)	

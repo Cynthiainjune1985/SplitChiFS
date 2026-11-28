@@ -1,0 +1,5 @@
+kind	rows	cohorts	arms	C_clinical	C_panel	C_both	deltaC	pct_sig
+FS-method	186	31	15	0.6429	0.601	0.6787	0.0358	54.8
+deployed	31	31	15	0.6429	0.6281	0.6944	0.0515	64.5
+pathway-4split	28	24	12	0.6443	0.6067	0.6839	0.0397	50.0
+published	144	30	14	0.6527	0.593	0.6811	0.0284	46.5
