@@ -1,0 +1,43 @@
+# The environment every number in RESULTS_SUMMARY.md was produced under, as installed at
+# <conda>/envs/mpm on the original machine.
+#
+#   conda env create -f environment.yml -n mpm
+#   PYTHON=$(conda run -n mpm which python) ./run_all.sh
+#
+# The versions are pinned because the results are sensitive to them: scikit-survival's coxnet
+# solver and RandomSurvivalForest, and lifelines' CoxPHFitter, all changed numerically across
+# minor releases. A different environment may reproduce the panels but shift the third decimal
+# of C / AUC / HR, which is enough to move ranks in the headline table.
+name: mpm
+channels:
+  - conda-forge
+  - sebp
+dependencies:
+  - python=3.10.15
+  - numpy=2.2.6
+  - pandas=2.3.3
+  - scipy=1.14.1
+  - scikit-learn=1.7.2
+  - statsmodels=0.14.6
+  - openpyxl=3.1.5
+  # clinical/code/01_curate_supplements.py reads three legacy .xls supplements (GSE15459 among
+  # them). pandas needs xlrd for .xls; openpyxl only covers .xlsx. Also absent from this file and
+  # satisfied from ~/.local, so the clinical stage died on any machine without it.
+  - xlrd=2.0.2
+  # matplotlib is imported by manuscript/code/make_figures.py. It was
+  # missing from this file: on the original machine it resolved from ~/.local, so the figure
+  # scripts only worked there. Pinned to the version that produced the shipped figures.
+  - matplotlib=3.10.9
+  # torch imports typing_extensions at module level. Also absent here and satisfied from
+  # ~/.local, so `import torch` -- and therefore all of --ground-zero -- failed on any machine
+  # without it once user site-packages were excluded.
+  - typing_extensions=4.16.0
+  - pip
+  - pip:
+      - scikit-survival==0.25.0
+      - lifelines==0.30.0
+      # torch is needed ONLY for --ground-zero: stages 02 and 03 run the 1-way and 2-way epistatic
+      # chi2 sweeps on the GPU. Assembly and every downstream analysis run without it. Install the
+      # CUDA build that matches your driver rather than the default CPU wheel, or ground zero will
+      # be unusably slow.
+      - torch==2.5.0
