@@ -44,7 +44,7 @@ SOURCES["ICGC_LIRI"]  = ("ICGC", "LIRI-JP", "https://dcc.icgc.org/projects/LIRI-
 SOURCES["PACA_AU"]    = ("ICGC", "PACA-AU", "https://dcc.icgc.org/projects/PACA-AU")
 SOURCES["mp2prt"]     = ("GDC", "MP2PRT-ALL", "https://portal.gdc.cancer.gov/projects/MP2PRT-ALL")
 SOURCES["Blum"]       = ("ArrayExpress", "E-MTAB-6877", "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6877")
-SOURCES["NCI2023"]    = ("dbGaP / publication supplement", "phs002207 (Nair et al. 2023, Tables S3 and S4)", "https://doi.org/10.1016/j.xcrm.2023.100938")
+SOURCES["NCI2023"]    = ("Publication supplement", "Nair et al. 2023, Tables S3 and S4 (dbGaP phs002207)", "https://doi.org/10.1016/j.xcrm.2023.100938")
 
 # The discovery (train/held-out) cohort is NOT TCGA for every arm: DLBC trains on a GEO
 # series, ALL/TARGET_ALL on TARGET-ALL-P2, MESO on the MESOMICS pan-MPM set.
@@ -52,7 +52,7 @@ DISCOVERY = {
  "ALL":        ("GDC / TARGET", "TARGET-ALL-P2", "https://portal.gdc.cancer.gov/projects/TARGET-ALL-P2"),
  "TARGET_ALL": ("GDC / TARGET", "TARGET-ALL-P2", "https://portal.gdc.cancer.gov/projects/TARGET-ALL-P2"),
  "DLBC":       ("GEO", "GSE181063", "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181063"),
- "MESO":       ("EGA / MESOMICS", "EGAS00001004812", "https://ega-archive.org/studies/EGAS00001004812"),
+ "MESO":       ("MESOMICS data release (GitHub)", "EGAS00001004812", "https://github.com/IARCbioinfo/MESOMICS_data"),
 }
 
 # cohorts held in <arm>/cache/<NAME>_surv.tsv rather than a clinical_os.tsv directory.

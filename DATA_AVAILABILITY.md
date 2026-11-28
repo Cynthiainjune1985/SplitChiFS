@@ -39,8 +39,8 @@ regenerated from the staged data by `python3 scripts/21_export_ids.py`.
 | cBioPortal datahub | METABRIC (BRCA) | https://github.com/cBioPortal/datahub |
 | ICGC | LIRI-JP (LIHC), PACA-AU (PAAD) | https://dcc.icgc.org |
 | CGGA | mRNAseq_325, mRNAseq_693 (LGG) | http://www.cgga.org.cn/download.jsp |
-| EGA | MESOMICS, the MESO discovery cohort (controlled access) | https://ega-archive.org |
-| Publication supplement / dbGaP | the NCI mesothelioma cohort (MESO) | https://doi.org/10.1016/j.xcrm.2023.100938 |
+| MESOMICS data release (GitHub) | the MESO discovery cohort: expression matrices and the sample table | https://github.com/IARCbioinfo/MESOMICS_data |
+| Publication supplement | the NCI mesothelioma cohort (MESO) | https://doi.org/10.1016/j.xcrm.2023.100938 |
 | DepMap | CRISPRGeneEffect + Model, for the functional-support columns | https://depmap.org/portal/download/ |
 | MSigDB | Hallmark and KEGG gene sets | https://www.gsea-msigdb.org/gsea/msigdb |
 
@@ -201,13 +201,13 @@ train 394 / held-out 100 — `ids/splits/LUSC.tsv`
 
 ### MESO
 
-*Discovery:* **EGAS00001004812** (EGA / MESOMICS, controlled access) — <https://ega-archive.org/studies/EGAS00001004812>  
+*Discovery:* **EGAS00001004812** (MESOMICS data release, GitHub) — <https://github.com/IARCbioinfo/MESOMICS_data>  
 train 73 / held-out 19 — `ids/splits/MESO.tsv`
 
 | external cohort | accession | source | n | sample IDs |
 |---|---|---|---:|---|
 | Blum | [E-MTAB-6877](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6877) | ArrayExpress | 60 | `ids/external/MESO__Blum.tsv` |
-| NCI2023 | [phs002207 (Nair et al. 2023, Tables S3 and S4)](https://doi.org/10.1016/j.xcrm.2023.100938) | dbGaP / publication supplement | 122 | `ids/external/MESO__NCI2023.tsv` |
+| NCI2023 | [Nair et al. 2023, Tables S3 and S4 (dbGaP phs002207)](https://doi.org/10.1016/j.xcrm.2023.100938) | Publication supplement | 122 | `ids/external/MESO__NCI2023.tsv` |
 
 ### OV
 
@@ -279,12 +279,12 @@ train 63 / held-out 16 — `ids/splits/UVM.tsv`
    `TARGET_ALL` are the same TARGET-ALL-P2 cohort under two directory names, and their
    rows are therefore duplicates rather than independent arms; `MESO` trains on the
    MESOMICS pan-MPM set, not TCGA-MESO.
-2. **MESO sources.** The MESOMICS discovery set is study EGAS00001004812 of the European
-   Genome-phenome Archive, which is under controlled access. `Blum` is ArrayExpress
-   E-MTAB-6877 (Blum et al., Nat Commun 2019;10:1333). `NCI2023` is the NCI mesothelioma
-   cohort of Nair et al. (Cell Rep Med 2023;4:100938): its expression and clinical data are
-   the paper's supplementary Tables S3 and S4, and its sequence data are dbGaP phs002207
-   (controlled access).
+2. **MESO sources.** All three mesothelioma cohorts are public. The MESOMICS discovery set
+   comes from the public data release of the MESOMICS project (<https://github.com/IARCbioinfo/MESOMICS_data>;
+   study accession EGAS00001004812). `Blum` is ArrayExpress E-MTAB-6877 (Blum et al., Nat
+   Commun 2019;10:1333). `NCI2023` is the NCI mesothelioma cohort of Nair et al. (Cell Rep
+   Med 2023;4:100938; study accession dbGaP phs002207): its expression and clinical data are
+   the paper's supplementary Tables S3 and S4.
 3. **E-MTAB-1980 sample labels were restored.** The staged copy carried positional labels
    (`1`..`106`); those integers are exactly the archive's `ccRCC-<n>` numbers, so the
    exported IDs use the archive form. (This integer labelling is the same dtype quirk that

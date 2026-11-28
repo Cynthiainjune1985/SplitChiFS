@@ -69,9 +69,9 @@ LUSC	GSE73403	external validation	GEO	GSE73403	69	ids/external/LUSC__GSE73403.ts
 LUSC	LUSC	held-out (unseen)	GDC / TCGA	TCGA-LUSC	100	ids/splits/LUSC.tsv	https://portal.gdc.cancer.gov/projects/TCGA-LUSC
 LUSC	LUSC	train	GDC / TCGA	TCGA-LUSC	394	ids/splits/LUSC.tsv	https://portal.gdc.cancer.gov/projects/TCGA-LUSC
 MESO	Blum	external validation	ArrayExpress	E-MTAB-6877	60	ids/external/MESO__Blum.tsv	https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6877
-MESO	NCI2023	external validation	dbGaP / publication supplement	phs002207 (Nair et al. 2023, Tables S3 and S4)	122	ids/external/MESO__NCI2023.tsv	https://doi.org/10.1016/j.xcrm.2023.100938
-MESO	MESO	held-out (unseen)	EGA / MESOMICS	EGAS00001004812	19	ids/splits/MESO.tsv	https://ega-archive.org/studies/EGAS00001004812
-MESO	MESO	train	EGA / MESOMICS	EGAS00001004812	73	ids/splits/MESO.tsv	https://ega-archive.org/studies/EGAS00001004812
+MESO	NCI2023	external validation	Publication supplement	Nair et al. 2023, Tables S3 and S4 (dbGaP phs002207)	122	ids/external/MESO__NCI2023.tsv	https://doi.org/10.1016/j.xcrm.2023.100938
+MESO	MESO	held-out (unseen)	MESOMICS data release (GitHub)	EGAS00001004812	19	ids/splits/MESO.tsv	https://github.com/IARCbioinfo/MESOMICS_data
+MESO	MESO	train	MESOMICS data release (GitHub)	EGAS00001004812	73	ids/splits/MESO.tsv	https://github.com/IARCbioinfo/MESOMICS_data
 OV	GSE17260	external validation	GEO	GSE17260	110	ids/external/OV__GSE17260.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17260
 OV	GSE26712	external validation	GEO	GSE26712	185	ids/external/OV__GSE26712.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE26712
 OV	GSE30161	external validation	GEO	GSE30161	47	ids/external/OV__GSE30161.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30161

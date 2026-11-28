@@ -144,9 +144,6 @@ The files named without a folder are under `reviewerpush/02_logrank_screen/outpu
   it. Its reported result ships in `output/aggregated_rivals.*`, beside an independent re-run in
   `*.rerun.*`. Run it by hand, for example
   `cd stability && NPROC=48 B_AGG=60 SELECTORS="LASSO-Cox,SES,FBED" python scripts/04_aggregated_rivals.py`.
-- **`landmark_provenance.py`** reproduces the shipped `landmark_provenance_balance.tsv` in every
-  cell but one: for MESO it reports the pathway-seeded pipeline's 18-month landmark, where the
-  shipped table has `-`.
 - **Package versions.** `environment.yml` pins them because the survival models changed numerically
   between releases.
 
@@ -165,9 +162,7 @@ Running steps 2 and 3 needs three folders beside the code:
 The three folders are not deposited, because the expression and clinical data are not
 redistributed. To run steps 2 and 3, rebuild them from the public archives as described next.
 
-**Rebuilding them from the public archives.** Every source dataset is held by a public archive. One of
-them, the MESOMICS mesothelioma cohort, is under controlled access at the European Genome-phenome
-Archive (EGAS00001004812). `DATA_AVAILABILITY.md`
+**Rebuilding them from the public archives.** Every source dataset is public. `DATA_AVAILABILITY.md`
 gives the accession and URL of every cohort, and `ids/` lists exactly which samples were used and in
 which fold. The scripts that prepared the cohorts are in `data_preparation/` and
 `discovery/<CANCER>/00_*.py`. Several of them read intermediate files of the original machine, and no
@@ -207,4 +202,4 @@ grep -rlE 'NCARD[ ,\t;]' inputs output ids
 
 ## Licence
 
-To be chosen by the authors.
+MIT. See `LICENSE`.
