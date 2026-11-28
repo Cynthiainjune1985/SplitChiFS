@@ -1,0 +1,3 @@
+arm	cohort	median_C	n_panels	reason
+KIRC	GSE29609	0.379	13	median C < 0.5 across all panels
+KIRC	GSE29609	0.379	15	median C < 0.5 across all panels

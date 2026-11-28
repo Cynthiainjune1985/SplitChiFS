@@ -1,0 +1,25 @@
+comparison	axis	diff_mean	p_mean	diff_mean_no_dup	p_mean_no_dup	diff_max	p_max	max_flips_sign
+deployed vs FS-method	ext C	0.0145	0.0353	0.0155	0.0353	0.0009	0.8753	False
+deployed vs FS-method	ext AUC	0.0102	0.5245	0.0118	0.391	-0.0191	0.1688	True
+deployed vs FS-method	ext HR/SD	0.123	0.0084	0.126	0.0166	0.035	0.8753	False
+deployed vs FS-method	KEGG support	0.0566	0.0479	0.0504	0.0785	-0.0891	0.0131	True
+deployed vs FS-method	n_enriched	1.09	0.1205	1.0	0.1937	-2.2	0.1376	True
+deployed vs FS-method	frac_dep	0.0039	0.674	0.0045	0.8658	-0.0344	0.0793	True
+deployed vs published	ext C	0.0461	0.0003	0.0452	0.0006	0.0018	0.4637	False
+deployed vs published	ext AUC	0.0747	0.0001	0.0706	0.0002	-0.0016	0.7436	True
+deployed vs published	ext HR/SD	0.253	0.0003	0.244	0.0006	-0.011	1.0	True
+deployed vs published	KEGG support	-0.2182	0.001	-0.2422	0.0004	-0.6164	0.0	False
+deployed vs published	n_enriched	-2.54	0.4037	-3.27	0.2078	-18.0	0.0034	False
+deployed vs published	frac_dep	-0.0857	0.0021	-0.0913	0.0026	-0.3268	0.0001	False
+pathway-4split vs FS-method	ext C	-0.0229	0.1688	-0.023	0.2166	-0.0364	0.0084	False
+pathway-4split vs FS-method	ext AUC	-0.0376	0.2078	-0.0327	0.3575	-0.0664	0.0181	False
+pathway-4split vs FS-method	ext HR/SD	-0.119	0.073	-0.116	0.1189	-0.207	0.0054	False
+pathway-4split vs FS-method	KEGG support	0.2762	0.0009	0.2763	0.0017	0.1653	0.0256	False
+pathway-4split vs FS-method	n_enriched	1.29	0.0933	1.11	0.1695	-0.87	0.5614	True
+pathway-4split vs FS-method	frac_dep	0.1341	0.0047	0.1448	0.0044	0.1087	0.0414	False
+pathway-4split vs published	ext C	0.0072	0.5619	0.0052	0.7197	-0.0369	0.0155	True
+pathway-4split vs published	ext AUC	0.0182	0.2522	0.0167	0.3303	-0.0576	0.0017	True
+pathway-4split vs published	ext HR/SD	0.008	0.5701	-0.001	0.6832	-0.256	0.0034	True
+pathway-4split vs published	KEGG support	0.025	0.6685	0.0086	0.8904	-0.3405	0.001	True
+pathway-4split vs published	n_enriched	-2.41	0.2805	-3.24	0.1401	-16.81	0.0076	False
+pathway-4split vs published	frac_dep	0.0113	0.9799	0.013	1.0	-0.2177	0.0076	True

@@ -1,0 +1,8 @@
+test	x	y	n	rho	p	note
+1. dependency ~ loading	rho_proliferation	frac_dep	136	0.378	5.67e-06	pooled
+1. dependency ~ loading	z_rho_proliferation	z_frac_dep	124	0.383	1.16e-05	within-arm z
+1. dependency ~ stromal	rho_stromal	frac_dep	136	-0.246	0.00384	pooled
+1. pathway-support ~ loading	rho_proliferation	support	136	0.128	0.138	pooled
+3. C ~ loading	rho_proliferation	C_ext	125	0.359	3.93e-05	pooled
+3. C ~ loading	z_rho_proliferation	z_C_ext	125	-0.192	0.0315	within-arm z
+3. C ~ dependency	C_ext	frac_dep	125	0.076	0.398	pooled (the decoupling itself)

@@ -1,0 +1,4 @@
+model	term	coef	p	n
+frac_dep ~ C	C	-0.243	0.00769	118
+frac_dep ~ C + loading	C	-0.191	0.0272	118
+frac_dep ~ C + loading	proliferation loading	0.359	4.35e-05	118

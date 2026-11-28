@@ -1,0 +1,5 @@
+kind	n	arms	rho_stromal	rho_immune	rho_proliferation	tme_minus_prolif
+FS-method	66	11	0.098	0.052	0.145	0.112
+pathway	14	14	0.168	0.034	0.14	0.112
+deployed	28	16	0.079	0.018	0.153	0.093
+published	47	10	0.035	0.051	0.272	-0.045
