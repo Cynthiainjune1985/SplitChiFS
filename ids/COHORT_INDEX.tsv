@@ -1,0 +1,101 @@
+arm	cohort	role	source_db	accession	n	id_file	url
+ALL	mp2prt	external validation	GDC	MP2PRT-ALL	1510	ids/external/ALL__mp2prt.tsv	https://portal.gdc.cancer.gov/projects/MP2PRT-ALL
+ALL	ALL	held-out (unseen)	GDC / TARGET	TARGET-ALL-P2	36	ids/splits/ALL.tsv	https://portal.gdc.cancer.gov/projects/TARGET-ALL-P2
+ALL	ALL	train	GDC / TARGET	TARGET-ALL-P2	141	ids/splits/ALL.tsv	https://portal.gdc.cancer.gov/projects/TARGET-ALL-P2
+BLCA	GSE13507	external validation	GEO	GSE13507	165	ids/external/BLCA__GSE13507.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE13507
+BLCA	GSE31684	external validation	GEO	GSE31684	93	ids/external/BLCA__GSE31684.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31684
+BLCA	GSE32894	external validation	GEO	GSE32894	224	ids/external/BLCA__GSE32894.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32894
+BLCA	BLCA	held-out (unseen)	GDC / TCGA	TCGA-BLCA	81	ids/splits/BLCA.tsv	https://portal.gdc.cancer.gov/projects/TCGA-BLCA
+BLCA	BLCA	train	GDC / TCGA	TCGA-BLCA	324	ids/splits/BLCA.tsv	https://portal.gdc.cancer.gov/projects/TCGA-BLCA
+BRCA	GSE20685	external validation	GEO	GSE20685	327	ids/external/BRCA__GSE20685.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE20685
+BRCA	GSE42568	external validation	GEO	GSE42568	104	ids/external/BRCA__GSE42568.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE42568
+BRCA	METABRIC	external validation	cBioPortal datahub	brca_metabric	1979	ids/external/BRCA__METABRIC.tsv	https://github.com/cBioPortal/datahub/tree/master/public/brca_metabric
+BRCA	SCAN_B_GSE96058	external validation	GEO	GSE96058	3409	ids/external/BRCA__SCAN_B_GSE96058.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96058
+BRCA	BRCA	held-out (unseen)	GDC / TCGA	TCGA-BRCA	203	ids/splits/BRCA.tsv	https://portal.gdc.cancer.gov/projects/TCGA-BRCA
+BRCA	BRCA	train	GDC / TCGA	TCGA-BRCA	809	ids/splits/BRCA.tsv	https://portal.gdc.cancer.gov/projects/TCGA-BRCA
+CESC	GSE44001	external validation	GEO	GSE44001	300	ids/external/CESC__GSE44001.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE44001
+CESC	GSE52903	external validation	GEO	GSE52903	55	ids/external/CESC__GSE52903.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52903
+CESC	CESC	held-out (unseen)	GDC / TCGA	TCGA-CESC	59	ids/splits/CESC.tsv	https://portal.gdc.cancer.gov/projects/TCGA-CESC
+CESC	CESC	train	GDC / TCGA	TCGA-CESC	231	ids/splits/CESC.tsv	https://portal.gdc.cancer.gov/projects/TCGA-CESC
+COADREAD	GSE17536	external validation	GEO	GSE17536	177	ids/external/COADREAD__GSE17536.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17536
+COADREAD	GSE39582	external validation	GEO	GSE39582	556	ids/external/COADREAD__GSE39582.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE39582
+COADREAD	COADREAD	held-out (unseen)	GDC / TCGA	TCGA-COADREAD	75	ids/splits/COADREAD.tsv	https://portal.gdc.cancer.gov/projects/TCGA-COADREAD
+COADREAD	COADREAD	train	GDC / TCGA	TCGA-COADREAD	297	ids/splits/COADREAD.tsv	https://portal.gdc.cancer.gov/projects/TCGA-COADREAD
+DLBC	GSE10846	external validation	GEO	GSE10846	412	ids/external/DLBC__GSE10846.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE10846
+DLBC	GSE32918	external validation	GEO	GSE32918	244	ids/external/DLBC__GSE32918.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32918
+DLBC	GSE87371	external validation	GEO	GSE87371	221	ids/external/DLBC__GSE87371.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE87371
+DLBC	TCGA-DLBC	external validation	GDC / TCGA	TCGA-DLBC	47	ids/external/DLBC__TCGA-DLBC.tsv	https://portal.gdc.cancer.gov/projects/TCGA-DLBC
+DLBC	DLBC	held-out (unseen)	GEO	GSE181063	208	ids/splits/DLBC.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181063
+DLBC	DLBC	train	GEO	GSE181063	829	ids/splits/DLBC.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181063
+GBM	GSE13041	external validation	GEO	GSE13041	27	ids/external/GBM__GSE13041.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE13041
+GBM	GSE7696	external validation	GEO	GSE7696	80	ids/external/GBM__GSE7696.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE7696
+GBM	GSE83300	external validation	GEO	GSE83300	50	ids/external/GBM__GSE83300.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE83300
+GBM	GBM	held-out (unseen)	GDC / TCGA	TCGA-GBM	103	ids/splits/GBM.tsv	https://portal.gdc.cancer.gov/projects/TCGA-GBM
+GBM	GBM	train	GDC / TCGA	TCGA-GBM	415	ids/splits/GBM.tsv	https://portal.gdc.cancer.gov/projects/TCGA-GBM
+HNSC	GSE41613	external validation	GEO	GSE41613	97	ids/external/HNSC__GSE41613.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE41613
+HNSC	GSE65858	external validation	GEO	GSE65858	270	ids/external/HNSC__GSE65858.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65858
+HNSC	HNSC	held-out (unseen)	GDC / TCGA	TCGA-HNSC	104	ids/splits/HNSC.tsv	https://portal.gdc.cancer.gov/projects/TCGA-HNSC
+HNSC	HNSC	train	GDC / TCGA	TCGA-HNSC	414	ids/splits/HNSC.tsv	https://portal.gdc.cancer.gov/projects/TCGA-HNSC
+KIRC	CPTAC	external validation	CPTAC / GDC	CPTAC-3 ccRCC	233	ids/external/KIRC__CPTAC.tsv	https://portal.gdc.cancer.gov/projects/CPTAC-3
+KIRC	EMTAB1980	external validation	ArrayExpress	E-MTAB-1980	101	ids/external/KIRC__EMTAB1980.tsv	https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-1980
+KIRC	GSE29609	external validation	GEO	GSE29609	39	ids/external/KIRC__GSE29609.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE29609
+KIRC	KIRC	held-out (unseen)	GDC / TCGA	TCGA-KIRC	107	ids/splits/KIRC.tsv	https://portal.gdc.cancer.gov/projects/TCGA-KIRC
+KIRC	KIRC	train	GDC / TCGA	TCGA-KIRC	424	ids/splits/KIRC.tsv	https://portal.gdc.cancer.gov/projects/TCGA-KIRC
+LAML	GSE12417-GPL570	external validation	GEO	GSE12417 (GPL570)	79	ids/external/LAML__GSE12417-GPL570.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE12417
+LAML	GSE12417-GPL96	external validation	GEO	GSE12417 (GPL96)	163	ids/external/LAML__GSE12417-GPL96.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE12417
+LAML	GSE37642-GPL570	external validation	GEO	GSE37642 (GPL570)	136	ids/external/LAML__GSE37642-GPL570.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE37642
+LAML	GSE37642-GPL96	external validation	GEO	GSE37642 (GPL96)	417	ids/external/LAML__GSE37642-GPL96.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE37642
+LAML	GSE71014	external validation	GEO	GSE71014	104	ids/external/LAML__GSE71014.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE71014
+LAML	LAML	held-out (unseen)	GDC / TCGA	TCGA-LAML	31	ids/splits/LAML.tsv	https://portal.gdc.cancer.gov/projects/TCGA-LAML
+LAML	LAML	train	GDC / TCGA	TCGA-LAML	118	ids/splits/LAML.tsv	https://portal.gdc.cancer.gov/projects/TCGA-LAML
+LGG	CGGA_325	external validation	CGGA	mRNAseq_325	137	ids/external/LGG__CGGA_325.tsv	http://www.cgga.org.cn/download.jsp
+LGG	CGGA_693	external validation	CGGA	mRNAseq_693	271	ids/external/LGG__CGGA_693.tsv	http://www.cgga.org.cn/download.jsp
+LGG	EORTC_GSE107850	external validation	GEO	GSE107850	195	ids/external/LGG__EORTC_GSE107850.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107850
+LGG	Gravendeel	external validation	GEO	GSE16011	108	ids/external/LGG__Gravendeel.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE16011
+LGG	Rembrandt	external validation	GEO / REMBRANDT	GSE108476	139	ids/external/LGG__Rembrandt.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE108476
+LGG	LGG	held-out (unseen)	GDC / TCGA	TCGA-LGG	94	ids/splits/LGG.tsv	https://portal.gdc.cancer.gov/projects/TCGA-LGG
+LGG	LGG	train	GDC / TCGA	TCGA-LGG	372	ids/splits/LGG.tsv	https://portal.gdc.cancer.gov/projects/TCGA-LGG
+LIHC	GSE14520	external validation	GEO	GSE14520	221	ids/external/LIHC__GSE14520.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE14520
+LIHC	ICGC_LIRI	external validation	ICGC	LIRI-JP	232	ids/external/LIHC__ICGC_LIRI.tsv	https://dcc.icgc.org/projects/LIRI-JP
+LIHC	LIHC	held-out (unseen)	GDC / TCGA	TCGA-LIHC	61	ids/splits/LIHC.tsv	https://portal.gdc.cancer.gov/projects/TCGA-LIHC
+LIHC	LIHC	train	GDC / TCGA	TCGA-LIHC	243	ids/splits/LIHC.tsv	https://portal.gdc.cancer.gov/projects/TCGA-LIHC
+LUAD	GSE30219	external validation	GEO	GSE30219	83	ids/external/LUAD__GSE30219.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30219
+LUAD	GSE68465	external validation	GEO	GSE68465	442	ids/external/LUAD__GSE68465.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68465
+LUAD	LUAD	held-out (unseen)	GDC / TCGA	TCGA-LUAD	89	ids/splits/LUAD.tsv	https://portal.gdc.cancer.gov/projects/TCGA-LUAD
+LUAD	LUAD	train	GDC / TCGA	TCGA-LUAD	353	ids/splits/LUAD.tsv	https://portal.gdc.cancer.gov/projects/TCGA-LUAD
+LUSC	GSE30219_SQC	external validation	GEO	GSE30219	61	ids/external/LUSC__GSE30219_SQC.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30219
+LUSC	GSE37745_SQC	external validation	GEO	GSE37745	66	ids/external/LUSC__GSE37745_SQC.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE37745
+LUSC	GSE73403	external validation	GEO	GSE73403	69	ids/external/LUSC__GSE73403.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73403
+LUSC	LUSC	held-out (unseen)	GDC / TCGA	TCGA-LUSC	100	ids/splits/LUSC.tsv	https://portal.gdc.cancer.gov/projects/TCGA-LUSC
+LUSC	LUSC	train	GDC / TCGA	TCGA-LUSC	394	ids/splits/LUSC.tsv	https://portal.gdc.cancer.gov/projects/TCGA-LUSC
+MESO	Blum	external validation	not recorded in this package	CONFIRM BEFORE SUBMISSION	60	ids/external/MESO__Blum.tsv	
+MESO	NCI2023	external validation	not recorded in this package	CONFIRM BEFORE SUBMISSION	122	ids/external/MESO__NCI2023.tsv	
+MESO	MESO	held-out (unseen)	MESOMICS (pan-MPM)	not recorded in this package -- CONFIRM BEFORE SUBMISSION	19	ids/splits/MESO.tsv	
+MESO	MESO	train	MESOMICS (pan-MPM)	not recorded in this package -- CONFIRM BEFORE SUBMISSION	73	ids/splits/MESO.tsv	
+OV	GSE17260	external validation	GEO	GSE17260	110	ids/external/OV__GSE17260.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17260
+OV	GSE26712	external validation	GEO	GSE26712	185	ids/external/OV__GSE26712.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE26712
+OV	GSE30161	external validation	GEO	GSE30161	47	ids/external/OV__GSE30161.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30161
+OV	GSE32062	external validation	GEO	GSE32062	260	ids/external/OV__GSE32062.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32062
+OV	OV	held-out (unseen)	GDC / TCGA	TCGA-OV	61	ids/splits/OV.tsv	https://portal.gdc.cancer.gov/projects/TCGA-OV
+OV	OV	train	GDC / TCGA	TCGA-OV	243	ids/splits/OV.tsv	https://portal.gdc.cancer.gov/projects/TCGA-OV
+PAAD	GSE62452	external validation	GEO	GSE62452	65	ids/external/PAAD__GSE62452.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE62452
+PAAD	GSE71729	external validation	GEO	GSE71729	125	ids/external/PAAD__GSE71729.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE71729
+PAAD	PACA_AU	external validation	ICGC	PACA-AU	90	ids/external/PAAD__PACA_AU.tsv	https://dcc.icgc.org/projects/PACA-AU
+PAAD	PAAD	held-out (unseen)	GDC / TCGA	TCGA-PAAD	33	ids/splits/PAAD.tsv	https://portal.gdc.cancer.gov/projects/TCGA-PAAD
+PAAD	PAAD	train	GDC / TCGA	TCGA-PAAD	127	ids/splits/PAAD.tsv	https://portal.gdc.cancer.gov/projects/TCGA-PAAD
+SKCM	GSE19234	external validation	GEO	GSE19234	44	ids/external/SKCM__GSE19234.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE19234
+SKCM	GSE54467	external validation	GEO	GSE54467	79	ids/external/SKCM__GSE54467.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54467
+SKCM	GSE65904	external validation	GEO	GSE65904	210	ids/external/SKCM__GSE65904.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65904
+SKCM	SKCM	held-out (unseen)	GDC / TCGA	TCGA-SKCM	92	ids/splits/SKCM.tsv	https://portal.gdc.cancer.gov/projects/TCGA-SKCM
+SKCM	SKCM	train	GDC / TCGA	TCGA-SKCM	366	ids/splits/SKCM.tsv	https://portal.gdc.cancer.gov/projects/TCGA-SKCM
+STAD	GSE15459	external validation	GEO	GSE15459	192	ids/external/STAD__GSE15459.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE15459
+STAD	GSE62254	external validation	GEO	GSE62254	269	ids/external/STAD__GSE62254.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE62254
+STAD	GSE84437	external validation	GEO	GSE84437	433	ids/external/STAD__GSE84437.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84437
+STAD	STAD	held-out (unseen)	GDC / TCGA	TCGA-STAD	74	ids/splits/STAD.tsv	https://portal.gdc.cancer.gov/projects/TCGA-STAD
+STAD	STAD	train	GDC / TCGA	TCGA-STAD	292	ids/splits/STAD.tsv	https://portal.gdc.cancer.gov/projects/TCGA-STAD
+TARGET_ALL	mp2prt	external validation	GDC	MP2PRT-ALL	1510	ids/external/TARGET_ALL__mp2prt.tsv	https://portal.gdc.cancer.gov/projects/MP2PRT-ALL
+TARGET_ALL	TARGET_ALL	held-out (unseen)	GDC / TARGET	TARGET-ALL-P2	36	ids/splits/TARGET_ALL.tsv	https://portal.gdc.cancer.gov/projects/TARGET-ALL-P2
+TARGET_ALL	TARGET_ALL	train	GDC / TARGET	TARGET-ALL-P2	141	ids/splits/TARGET_ALL.tsv	https://portal.gdc.cancer.gov/projects/TARGET-ALL-P2
+UVM	GSE22138	external validation	GEO	GSE22138	63	ids/external/UVM__GSE22138.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE22138
+UVM	UVM	held-out (unseen)	GDC / TCGA	TCGA-UVM	16	ids/splits/UVM.tsv	https://portal.gdc.cancer.gov/projects/TCGA-UVM
+UVM	UVM	train	GDC / TCGA	TCGA-UVM	63	ids/splits/UVM.tsv	https://portal.gdc.cancer.gov/projects/TCGA-UVM
