@@ -1,0 +1,16 @@
+panel	kind	n	n_enriched	min_q	n_cancer_pathway_genes	n_drivers	drivers	biological_support
+MKI67-only	published	1	0		0	1	MKI67	1.0
+Oncotype-16	published	16	22	0.0	7	6	AURKA,BCL2,ERBB2,ESR1,MKI67,PGR	0.875
+PAM50	published	49	50	0.0	17	7	BCL2,ERBB2,ESR1,FOXA1,MKI67,MYC,PGR	0.612
+CCP/Prolaris-31	published	31	13	0.0	8	0		0.419
+Mammostrat-5	published	5	1	0.0	1	1	TP53	0.4
+MammaPrint-70	published	61	26	0.0	10	0		0.295
+LASSO-Cox	FS-method	20	2	0.0006	1	0		0.25
+EndoPredict-8	published	8	1	0.0021	2	0		0.25
+FBED	FS-method	20	2	0.0019	1	0		0.2
+ours-20	deployed	20	1	0.0005	1	0		0.15
+Random-Forest	FS-method	20	1	0.0015	2	0		0.1
+RFE	FS-method	20	0		1	0		0.05
+hybrid-6+top14	hybrid	20	0		0	0		0.0
+Univariate-Cox	FS-method	20	0		0	0		0.0
+SES	FS-method	20	0		0	0		0.0

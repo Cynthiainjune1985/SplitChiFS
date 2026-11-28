@@ -1,0 +1,16 @@
+panel	kind	n	mapped	mean_effect_pan	frac_dep_pan	mean_effect_breast	frac_dep_breast
+CCP/Prolaris-31	published	31	31	-0.952	0.581	-0.986	0.581
+EndoPredict-8	published	8	8	-0.449	0.375	-0.443	0.375
+PAM50	published	49	48	-0.435	0.292	-0.475	0.312
+Oncotype-16	published	16	16	-0.303	0.188	-0.339	0.25
+MammaPrint-70	published	61	46	-0.249	0.174	-0.244	0.174
+RFE	FS-method	20	9	-0.04	0.111	-0.036	0.111
+FBED	FS-method	20	15	-0.084	0.067	-0.097	0.067
+Univariate-Cox	FS-method	20	9	0.024	0.0	0.032	0.0
+Random-Forest	FS-method	20	17	-0.02	0.0	-0.027	0.0
+ours-20	deployed	20	15	-0.017	0.0	-0.022	0.0
+LASSO-Cox	FS-method	20	14	0.048	0.0	0.048	0.0
+hybrid-6+top14	hybrid	20	15	0.008	0.0	0.008	0.0
+SES	FS-method	20	11	0.048	0.0	0.05	0.0
+MKI67-only	published	1	1	-0.204	0.0	-0.171	0.0
+Mammostrat-5	published	5	5	0.032	0.0	-0.027	0.0

@@ -1,0 +1,4 @@
+panel	n_genes	TCGA-unseen	METABRIC	SCAN-B	GSE42568	GSE20685	mean_ext
+hallmark-LASSO	6	0.585	0.559	0.561	0.583	0.629	0.583
+ours-20	20	0.647	0.627	0.646	0.747	0.6	0.655
+hallmark-pathscore	18	0.712	0.617	0.646	0.618	0.615	0.624

@@ -1,0 +1,3 @@
+panel	cohort	n	events	n_genes	missing	C	AUC36	HR_perSD	p
+pathway-4split-20	held-out	36	16	16	0	0.762	0.786	2.59	0.002222035385203781
+pathway-4split-20	MP2PRT	1479	132	16	0	0.606	0.647	1.42	4.110604079942472e-05

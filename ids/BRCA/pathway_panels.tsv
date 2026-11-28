@@ -1,0 +1,12 @@
+panel	n_genes	n_enriched	min_q	n_cancer_pathway_genes	drivers	biological_support	top_pathways
+MKI67-only	1	0		0	MKI67	1.0	
+Oncotype-16	16	22	0.0	7	AURKA,BCL2,ERBB2,ESR1,MKI67,PGR	0.875	hsa05207_Chemical_carcinogenesis_receptor activation;hsa01524_Platinum_drug_resistance;hsa05200_Pathways_in_cancer;hsa01522_Endocrine_resistance
+PAM50	49	50	0.0	17	BCL2,ERBB2,ESR1,FOXA1,MKI67,MYC,PGR	0.612	hsa04110_Cell_cycle;hsa05207_Chemical_carcinogenesis_receptor activation;hsa05200_Pathways_in_cancer;hsa04915_Estrogen_signaling_pathway
+LASSO-Cox	20	2	0.0006	1		0.25	hsa04721_Synaptic_vesicle_cycle;hsa04360_Axon_guidance
+EndoPredict-8	8	1	0.0021	2		0.25	hsa05200_Pathways_in_cancer
+FBED	20	2	0.0019	1		0.2	hsa04360_Axon_guidance;hsa04062_Chemokine_signaling_pathway
+ours-20	20	1	0.0005	1		0.15	hsa04640_Hematopoietic_cell_lineage
+Random-Forest	20	1	0.0015	2		0.1	hsa04310_Wnt_signaling_pathway
+RFE	20	0		1		0.05	
+Univariate-Cox	20	0		0		0.0	
+SES	20	0		0		0.0	

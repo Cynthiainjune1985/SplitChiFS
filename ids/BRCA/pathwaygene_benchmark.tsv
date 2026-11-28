@@ -1,0 +1,4 @@
+panel	n_genes	TCGA-unseen	METABRIC	SCAN-B	GSE42568	GSE20685	mean_ext
+pathway-gene	22	0.648	0.538	0.586	0.548	0.504	0.544
+ours-20	20	0.647	0.627	0.646	0.747	0.6	0.655
+gene-4split-soft	9	0.652	0.621	0.636	0.702	0.613	0.643

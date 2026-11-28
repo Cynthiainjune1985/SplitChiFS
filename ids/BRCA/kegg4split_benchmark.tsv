@@ -1,0 +1,4 @@
+panel	n	train_CV_C	external_C	gap	frac_dep	kegg_support
+4split-epi (this)	10	0.651	0.586	0.065	0.5	0.7
+relaxed-CV LASSO (27)	27	0.614	0.559	0.055	0.333	0.889
+ours-20	20	0.667	0.655	0.012	0.0	0.15

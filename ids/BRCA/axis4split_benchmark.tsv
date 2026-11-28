@@ -1,0 +1,5 @@
+panel	n	train_CV_C	external_C	gap	frac_dep	kegg_support
+axis-4split (this)	7	0.604	0.616	-0.012	0.429	0.429
+kegg-4split (28)	10	0.651	0.586	0.065	0.75	0.7
+Oncotype-16	16	0.541	0.636	-0.095	0.25	0.875
+ours-20	20	0.667	0.655	0.012	0.0	0.15

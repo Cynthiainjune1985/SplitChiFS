@@ -1,0 +1,4 @@
+panel	n_genes	train_CV_C	frac_dep	kegg_support	external_C
+strict supported+enriched	20	0.539	1.0	1.0	0.556
+relaxed-CV (this)	27	0.614	0.333	0.889	0.559
+ours-20	20	0.667	0.0	0.15	0.655
