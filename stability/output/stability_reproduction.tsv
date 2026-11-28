@@ -1,0 +1,17 @@
+cancer	frozen_ours_phi	rerun_ours_phi	delta	best_rival_phi	ratio	source	reproduced
+DLBC	0.889	0.891	0.002	0.618	1.4	manuscript	True
+KIRC	0.87	0.868	-0.002	0.432	2.0	manuscript	True
+LGG	0.855	0.855	0.0	0.453	1.9	manuscript	True
+MESO	0.838	0.838	0.0	0.538	1.6	computed-here	True
+LUAD	0.836	0.836	0.0	0.445	1.9	manuscript	True
+LIHC	0.82	0.82	0.0	0.43	1.9	manuscript	True
+PAAD	0.806	0.806	0.0	0.404	2.0	manuscript	True
+ALL	0.801	0.801	0.0	0.59	1.4	manuscript	True
+BLCA	0.797	0.797	0.0	0.528	1.5	computed-here	True
+SKCM	0.778	0.778	0.0	0.498	1.6	manuscript	True
+BRCA	0.773	0.776	0.003	0.466	1.7	manuscript	True
+CESC	0.752	0.752	0.0	0.447	1.7	manuscript	True
+COADREAD	0.737	0.737	0.0	0.397	1.9	manuscript	True
+HNSC	0.703	0.703	0.0	0.451	1.6	manuscript	True
+LAML	0.664	0.664	0.0	0.626	1.1	computed-here	True
+LUSC	0.66	0.66	0.0	0.423	1.6	manuscript	True

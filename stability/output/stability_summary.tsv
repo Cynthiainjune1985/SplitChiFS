@@ -1,0 +1,17 @@
+cancer	ours_phi	best_rival_phi	ratio	ours_is_top	source	ours_jaccard	best_rival_jaccard
+DLBC	0.889	0.618	1.44	True	manuscript	0.811	0.473
+KIRC	0.87	0.432	2.01	True	manuscript	0.782	0.304
+LGG	0.855	0.453	1.89	True	manuscript	0.76	0.32
+MESO	0.838	0.538	1.56	True	added-here	0.736	0.423
+LUAD	0.836	0.445	1.88	True	manuscript	0.735	0.319
+LIHC	0.82	0.43	1.91	True	manuscript	0.711	0.31
+PAAD	0.806	0.404	2.0	True	manuscript	0.691	0.296
+ALL	0.801	0.59	1.36	True	manuscript	0.686	0.459
+BLCA	0.797	0.528	1.51	True	added-here	0.683	0.386
+SKCM	0.778	0.498	1.56	True	manuscript	0.658	0.363
+BRCA	0.773	0.466	1.66	True	manuscript	0.647	0.331
+CESC	0.752	0.447	1.68	True	manuscript	0.622	0.316
+COADREAD	0.737	0.397	1.86	True	manuscript	0.604	0.274
+HNSC	0.703	0.451	1.56	True	manuscript	0.563	0.32
+LAML	0.664	0.626	1.06	True	added-here	0.518	0.482
+LUSC	0.66	0.423	1.56	True	manuscript	0.517	0.296

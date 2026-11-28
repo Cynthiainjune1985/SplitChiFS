@@ -1,0 +1,27 @@
+# Absolute paths hard-coded in the deposited per-arm scripts -> where that content lives inside
+# this package. Applied by 02_run_discovery.sh to the copies it places in work/<ARM>/; the
+# deposited originals under discovery/ are never modified.
+#
+# Format:  <absolute-path-as-written-in-the-scripts>  <path-relative-to-package-root>
+# Longest source path wins, so a more specific rule may safely precede a broader one.
+
+/UPSTREAM/fs/depmap                                             reference/depmap
+/UPSTREAM/MS/biomarkerRep/DrugAnchored/pathway/kegg_hsa.gmt    reference/kegg_hsa.gmt
+/UPSTREAM/MS/Cancer/MESO                                       data/MESO
+/UPSTREAM/MS/Rep/LAML                                          data/LAML
+/UPSTREAM/MS/Rep/DLBC                                          data/DLBC
+/UPSTREAM/MS/_recovery                                         external/UPSTREAM/ge/MS/_recovery
+/UPSTREAM/ge/merged_panmpm/split                                  external/UPSTREAM/ge/merged_panmpm/split
+/UPSTREAM/fs                                                    external/UPSTREAM/fs
+
+# Belt-and-braces: the pathway4split pipelines fall back to a gseapy download cache under $HOME
+# when the Hallmark gmt is not beside them. 02_run_discovery.sh copies it into the work dir, but
+# map the stale cache path too so the fallback branch also resolves in-tree.
+/home/ubuntu/.cache/gseapy/Enrichr.MSigDB_Hallmark_2020.gmt                 reference/hallmark_msigdb2020.gmt
+
+# The four arms added after the original seventeen (GBM, OV, STAD, UVM) were derived in
+# Pipeline260805, whose scripts point at that pipeline's own reference/ copies. Same files,
+# different absolute prefix.
+/UPSTREAM/MS/Pipeline260805/reference/hallmark_msigdb2020.gmt  reference/hallmark_msigdb2020.gmt
+/UPSTREAM/MS/Pipeline260805/reference/kegg_hsa.gmt             reference/kegg_hsa.gmt
+/UPSTREAM/MS/Pipeline260805/reference/depmap                   reference/depmap

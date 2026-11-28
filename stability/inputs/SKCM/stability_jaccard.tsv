@@ -1,0 +1,8 @@
+method	jaccard	nogueira_phi
+ours (stability-selection)	0.658	0.778
+RFE	0.363	0.498
+SES	0.144	0.211
+LASSO-Cox	0.116	0.162
+Univariate-Cox	0.111	0.148
+Random-Forest	0.076	0.092
+FBED	0.052	0.049
