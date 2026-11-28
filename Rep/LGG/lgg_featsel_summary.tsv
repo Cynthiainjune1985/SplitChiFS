@@ -1,0 +1,13 @@
+panel	kind	n_genes	meanC	meanAUC	meanHR	nsig
+SES	FS-method	20	0.731	0.836	2.185	4
+LASSO-Cox	FS-method	20	0.73	0.838	2.185	4
+RFE	FS-method	20	0.729	0.836	2.158	4
+ours-20	deployed	20	0.725	0.828	2.138	4
+Univariate-Cox	FS-method	20	0.722	0.827	2.12	4
+FBED	FS-method	20	0.721	0.833	2.122	4
+Random-Forest	FS-method	20	0.715	0.82	2.072	4
+pathway-4split-10	pathway-4split	10	0.708	0.802	1.953	4
+pathway-4split-20	pathway-4split	20	0.708	0.8	1.985	4
+IRSS-6	published	6	0.696	0.798	1.995	4
+LGG-4	published	4	0.636	0.69	1.555	4
+MKI67-only	published	1	0.587	0.629	1.322	2

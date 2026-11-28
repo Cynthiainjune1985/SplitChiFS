@@ -1,0 +1,13 @@
+panel	kind	n_genes	n_requested	mean_C	mean_AUC36	mean_HR	sig_of_3	TCGA_unseen	GSE30219_SQC	GSE37745_SQC	GSE73403
+Chen-5	published	5	5	0.59	0.607	1.27	1/3	0.647	0.55	0.615	0.604
+Random-Forest	FS-method	20	20	0.576	0.621	1.22	0/3	0.531	0.589	0.558	0.58
+FBED	FS-method	20	20	0.576	0.602	1.25	0/3	0.59	0.567	0.584	0.577
+SES	FS-method	20	20	0.564	0.576	1.22	0/3	0.606	0.595	0.586	0.51
+RFE	FS-method	20	20	0.561	0.576	1.22	0/3	0.598	0.592	0.586	0.504
+Univariate-Cox	FS-method	20	20	0.558	0.573	1.22	0/3	0.602	0.595	0.585	0.495
+ours-5	deployed	5	5	0.555	0.54	1.17	0/3	0.576	0.572	0.539	0.553
+LASSO-Cox	FS-method	20	20	0.554	0.581	1.22	0/3	0.593	0.6	0.551	0.512
+Zhu-15	published	15	15	0.541	0.582	1.15	1/3	0.568	0.525	0.606	0.492
+MKI67-only	published	1	1	0.535	0.503	1.24	1/3	0.573	0.539	0.455	0.61
+Boutros-6	published	6	6	0.495	0.475	0.99	0/3	0.626	0.522	0.478	0.485
+Lau-3	published	3	3	0.479	0.461	0.99	0/3	0.64	0.515	0.493	0.43

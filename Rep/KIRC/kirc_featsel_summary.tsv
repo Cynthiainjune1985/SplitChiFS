@@ -1,0 +1,14 @@
+panel	kind	n_genes	meanC	meanAUC	meanHR	nsig
+ours-deployed25	deployed	21	0.73	0.73	2.26	2
+Oncotype-RCC	published	10	0.72	0.722	2.215	2
+ours-KIRC	deployed	26	0.696	0.698	2.075	2
+FBED	FS-method	25	0.695	0.712	2.07	2
+RFE	FS-method	25	0.692	0.708	2.03	2
+Univariate-Cox	FS-method	25	0.684	0.693	2.0	2
+SES	FS-method	25	0.684	0.693	2.0	2
+LASSO-Cox	FS-method	25	0.679	0.673	1.95	2
+Ferroptosis-11	published	10	0.669	0.66	1.95	2
+ClearCode34	published	33	0.668	0.679	1.915	2
+Random-Forest	FS-method	25	0.651	0.611	1.6	2
+Ferroptosis-5	published	4	0.623	0.582	1.625	1
+m6A-3	published	3	0.597	0.564	1.44	1

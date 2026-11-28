@@ -1,0 +1,14 @@
+panel	kind	n_genes	meanC	meanAUC	meanHR	nsig
+Immune5	published	5	0.735		2.4	1
+Chen5	published	5	0.734		2.48	1
+Karger10	published	10	0.734		2.41	1
+Frontiers6	published	6	0.724		2.37	1
+Univariate-Cox	FS-method	13	0.723		2.04	1
+Random-Forest	FS-method	13	0.719		2.14	1
+ours-13	deployed	12	0.71		2.23	1
+RFE	FS-method	13	0.708		2.06	1
+LASSO-Cox	FS-method	13	0.705		2.05	1
+SES	FS-method	13	0.703		1.98	1
+FrontOnc3	published	3	0.695		1.99	1
+iScience6	published	6	0.673		1.91	1
+FBED	FS-method	13	0.666		1.73	1
