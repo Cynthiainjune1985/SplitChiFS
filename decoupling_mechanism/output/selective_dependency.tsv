@@ -1,0 +1,13 @@
+threshold	dependency_kind	test	rho	p	n	arms
+80%	ALL dependencies (as published)	loading -> dependency (within-arm z)	0.423	1.76e-05	96	8
+80%	COMMON-ESSENTIAL only	loading -> dependency (within-arm z)	0.3339	0.000885	96	8
+80%	SELECTIVE only	loading -> dependency (within-arm z)	0.2842	0.00501	96	8
+90%	ALL dependencies (as published)	loading -> dependency (within-arm z)	0.423	1.76e-05	96	8
+90%	COMMON-ESSENTIAL only	loading -> dependency (within-arm z)	0.323	0.00133	96	8
+90%	SELECTIVE only	loading -> dependency (within-arm z)	0.3206	0.00145	96	8
+95%	ALL dependencies (as published)	loading -> dependency (within-arm z)	0.423	1.76e-05	96	8
+95%	COMMON-ESSENTIAL only	loading -> dependency (within-arm z)	0.3838	0.000114	96	8
+95%	SELECTIVE only	loading -> dependency (within-arm z)	0.369	0.000216	96	8
+90%	ALL dependencies (as published)	matched-C pairs (|dC|<=0.02): higher-loading panel richer	81/107	9.38e-09	277	11
+90%	COMMON-ESSENTIAL only	matched-C pairs (|dC|<=0.02): higher-loading panel richer	70/90	1.27e-07	277	11
+90%	SELECTIVE only	matched-C pairs (|dC|<=0.02): higher-loading panel richer	43/61	3.36e-05	277	11

@@ -1,0 +1,15 @@
+section	quantity	estimate	ci_lo	ci_hi	n	note
+A. mediation (cluster bootstrap over arms)	a: C -> loading	-0.1156			107	2000 of 2000 bootstrap resamples usable
+A. mediation (cluster bootstrap over arms)	b: loading -> frac_dep (| C)	0.3817			107	2000 of 2000 bootstrap resamples usable
+A. mediation (cluster bootstrap over arms)	total: C -> frac_dep	-0.2075	-0.5239	0.0964	107	2000 of 2000 bootstrap resamples usable
+A. mediation (cluster bootstrap over arms)	direct: C -> frac_dep (| loading)	-0.1633	-0.4997	0.1062	107	2000 of 2000 bootstrap resamples usable
+A. mediation (cluster bootstrap over arms)	indirect: C -> loading -> frac_dep	-0.0441	-0.1842	0.0638	107	2000 of 2000 bootstrap resamples usable
+A. mediation (cluster bootstrap over arms)	proportion mediated	0.2127	-1.4739	2.6579	107	2000 of 2000 bootstrap resamples usable
+B. matched-C pairs	pairs within |dC| <= 0.02	246			9	same arm, same discrimination to within the tolerance
+B. matched-C pairs	rho(d_loading, d_frac_dep)	0.4592			246	p=3.13e-14
+B. matched-C pairs	pairs where both panels have frac_dep = 0 (ties)	144/246			246	uninformative about direction; Wilcoxon drops them
+B. matched-C pairs	higher-loading panel is more dependency-rich	77/102			102	of the informative (non-tied) pairs; Wilcoxon p=1.97e-08
+B. matched-C pairs	mean d_frac_dep	0.0603			246	higher-loading minus lower-loading, matched on C
+C. size as a competing explanation	frac_dep ~ size (alone)	-0.2252			107	within-arm z
+C. size as a competing explanation	frac_dep ~ size + loading: size	-0.217			107	
+C. size as a competing explanation	frac_dep ~ size + loading: loading	0.3961			107	
