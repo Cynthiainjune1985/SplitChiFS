@@ -1,5 +1,0 @@
-kind	n_panels	n_arms	median_n_genes	KEGG_support	frac_dep	n_enriched	panels_support_p05	panels_dep_p05	stouffer_support	stouffer_dep
-pathway	22	19	8.5	0.5175	0.158	4.6364	13	2	4.95e-13	1.0
-published	52	10	6.5	0.4473	0.1544	6.6538	27	5	6.01e-09	1.0
-deployed	31	19	17.0	0.2397	0.0207	2.1935	4	0	0.123	1.0
-FS-method	66	11	20.0	0.1958	0.0131	1.303	5	0	0.283	1.0
