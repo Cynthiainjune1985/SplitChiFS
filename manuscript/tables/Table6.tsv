@@ -1,0 +1,5 @@
+Proposed standard	Why (this study)	Applied to the SplitChiFS panels
+1. Report a size-matched random-gene null drawn from the same candidate pool	Random panels average external C = 0.576 (0.521–0.688); in 4 cancers most exceed 0.60	Beats 95% of 500 draws in 9/19 cancers (median p = 0.052)
+2. Report incremental value over a stage-based model, in cohorts that record stage	Pooling cohorts without stage inflates ΔC from +0.0375 to +0.0515	ΔC +0.0375 over stage + age, no more than published signatures (+0.009; 95% CI −0.010 to +0.027)
+3. Do not infer tumour biology or drug targets from prognostic accuracy	External C is uncorrelated with CRISPR dependency, KEGG support and enrichment (|ρ| ≤ 0.059)	13/19 deployed panels contain no CRISPR dependency
+4. Pre-specify design choices, or report sensitivity to them	Landmark values and panel choice move external C by 0.01–0.02, the size of most claimed advantages	Margin over published: +0.040 shipped; +0.021 (p = 0.06) untuned with a training-data landmark rule

@@ -1,6 +1,25 @@
-*.i
-*.ii
-*.gpu
-*.ptx
-*.cubin
-*.fatbin
+# The data are not in this repository (README.md, "Getting the data"). They belong beside the code
+# when it runs, and must not be committed.
+/data/
+/reference/
+/external/
+
+# Working directories the pipeline creates
+/work/
+/stability/work/
+/reviewerpush/*/work/
+
+# Per-patient scores, bootstrap replicates and logs that a run writes
+/reviewerpush/03_patient_level_ci/output/patient_scores/
+*.pkl
+*.npz
+*.log
+
+# Figures and documents the manuscript scripts write
+/manuscript/figures/
+/manuscript/*.xlsx
+*.docx
+
+__pycache__/
+*.pyc
+.DS_Store

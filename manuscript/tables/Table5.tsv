@@ -1,0 +1,6 @@
+Design	Mean external C	− mean published	− mean of six selectors	− best selector (post hoc)
+Shipped panels (15 untuned + 4 author-fixed)	0.633	+0.040 (15/18; p < 0.001)	+0.024 (14/19; p = 0.004)	+0.008 (9/19; p = 0.568)
+Untuned pipeline, per-cancer landmarks	0.624	+0.031 (14/18; p = 0.008)	+0.015 (13/19; p = 0.049)	-0.001 (7/19; p = 0.395)
+Untuned, most balanced landmark in training	0.615	+0.021 (12/18; p = 0.060)	+0.006 (11/19; p = 0.196)	-0.010 (7/19; p = 0.156)
+Untuned, 36-month landmark for all	0.605	+0.014 (11/18; p = 0.212)	-0.004 (9/19; p = 0.515)	-0.020 (4/19; p = 0.014)
+Untuned, log-rank (censoring-aware) screen	0.608	+0.014 (12/18; p = 0.119)	-0.001 (10/19; p = 0.891)	-0.017 (6/19; p = 0.012)

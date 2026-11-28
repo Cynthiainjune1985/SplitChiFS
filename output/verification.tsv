@@ -1,0 +1,93 @@
+arm	item	n	status	detail
+ALL	deployed panel	27	PASS	
+ALL	pathway-4split panel20	16	PASS	
+BLCA	deployed panel (vs discovery_ours)	13	PASS	
+BLCA	FS: LASSO-Cox	25	PASS	
+BLCA	FS: Univariate-Cox	25	PASS	
+BLCA	FS: Random-Forest	25	NONDET-RF	24/25 shared (RSF n_jobs=4, non-deterministic)
+BLCA	FS: RFE	25	PASS	
+BLCA	FS: FBED	25	PASS	
+BLCA	FS: SES	25	PASS	
+BLCA	pathway-4split panel20	2	PASS	
+BLCA	benchmark mean C	12	PASS	
+BRCA	deployed panel	20	PASS	
+BRCA	FS: LASSO-Cox	20	PASS	
+BRCA	FS: Univariate-Cox	20	PASS	
+BRCA	FS: Random-Forest	20	NONDET-RF	same set, different order (RSF n_jobs=4, non-deterministic)
+BRCA	FS: RFE	20	PASS	
+BRCA	FS: FBED	20	PASS	
+BRCA	FS: SES	20	PASS	
+CESC	deployed panel	25	PASS	
+CESC	pathway-4split panel20	5	PASS	
+COADREAD	deployed panel	17	PASS	
+COADREAD	FS: LASSO-Cox	20	PASS	
+COADREAD	FS: Univariate-Cox	20	PASS	
+COADREAD	FS: Random-Forest	20	PASS	
+COADREAD	FS: RFE	20	PASS	
+COADREAD	FS: FBED	20	PASS	
+COADREAD	FS: SES	20	PASS	
+COADREAD	pathway-4split panel20	7	PASS	
+COADREAD	benchmark mean C	11	PASS	
+DLBC	deployed panel (vs discovery_ours)	16	DIFFER	16/16 shared
+DLBC	pathway-4split panel20	15	PASS	
+HNSC	deployed panel	15	PASS	
+HNSC	pathway-4split panel20	6	PASS	
+KIRC	deployed panel (vs discovery_ours)	26	PASS	
+KIRC	FS: LASSO-Cox	25	PASS	
+KIRC	FS: Univariate-Cox	25	PASS	
+KIRC	FS: Random-Forest	25	NONDET-RF	same set, different order (RSF n_jobs=4, non-deterministic)
+KIRC	FS: RFE	25	PASS	
+KIRC	FS: FBED	25	PASS	
+KIRC	FS: SES	25	PASS	
+KIRC	pathway-4split panel20	20	PASS	
+KIRC	benchmark mean C	13	DIFFER	max|Δ|=0.0340 (driver: ours-deployed25)
+LAML	deployed panel (vs discovery_ours)	15	PASS	
+LAML	pathway-4split panel20	3	PASS	
+LGG	deployed panel	48	PASS	
+LGG	FS: LASSO-Cox	20	PASS	
+LGG	FS: Univariate-Cox	20	PASS	
+LGG	FS: Random-Forest	20	NONDET-RF	18/20 shared (RSF n_jobs=4, non-deterministic)
+LGG	FS: RFE	20	PASS	
+LGG	FS: FBED	20	PASS	
+LGG	FS: SES	20	PASS	
+LGG	pathway-4split panel10	10	PASS	
+LGG	pathway-4split panel20	20	PASS	
+LGG	benchmark mean C	12	NONDET-RF	max|Δ|=0.0020 on Random-Forest only
+LIHC	deployed panel	12	PASS	
+LIHC	pathway-4split panel10	10	PASS	
+LIHC	pathway-4split panel20	13	PASS	
+LUAD	deployed panel	23	PASS	
+LUAD	FS: LASSO-Cox	20	PASS	
+LUAD	FS: Univariate-Cox	20	PASS	
+LUAD	FS: Random-Forest	20	PASS	
+LUAD	FS: RFE	20	PASS	
+LUAD	FS: FBED	20	PASS	
+LUAD	FS: SES	20	PASS	
+LUAD	pathway-4split panel20	1	PASS	
+LUAD	benchmark mean C	12	PASS	
+LUSC	deployed panel	5	PASS	
+LUSC	FS: LASSO-Cox	20	PASS	
+LUSC	FS: Univariate-Cox	20	PASS	
+LUSC	FS: Random-Forest	20	PASS	
+LUSC	FS: RFE	20	PASS	
+LUSC	FS: FBED	20	PASS	
+LUSC	FS: SES	20	PASS	
+LUSC	pathway-4split panel20	14	PASS	
+LUSC	benchmark mean C	12	PASS	
+MESO	FS: LASSO-Cox	13	PASS	
+MESO	FS: Univariate-Cox	13	PASS	
+MESO	FS: Random-Forest	13	NONDET-RF	12/13 shared (RSF n_jobs=4, non-deterministic)
+MESO	FS: RFE	13	PASS	
+MESO	FS: FBED	13	PASS	
+MESO	FS: SES	13	PASS	
+MESO	pathway-4split panel20	20	PASS	
+MESO	benchmark mean C	13	NONDET-RF	max|Δ|=0.0120 on Random-Forest only
+PAAD	deployed panel	6	PASS	
+PAAD	pathway-4split panel10	5	PASS	
+PAAD	pathway-4split panel20	5	PASS	
+SKCM	deployed panel	24	PASS	
+SKCM	pathway-4split panel20	13	PASS	
+TARGET_ALL	pathway-4split panel10	10	PASS	
+TARGET_ALL	pathway-4split panel20	20	PASS	
+UVM	deployed panel	17	PASS	
+UVM	pathway-4split panel20	2	PASS	

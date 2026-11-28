@@ -15,6 +15,8 @@ SRC = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))
 
 
 _TRAIN_ACC = None
+# Arms whose TCGA project stays discovery data although the recorded discovery cohort is not TCGA.
+TCGA_STAYS_DISCOVERY = {"MESO"}
 
 
 def train_accession(arm):
@@ -34,8 +36,8 @@ def is_discovery_cohort(cohort, arm):
     discovered on GSE181063 (829 train + 208 held-out), so TCGA-DLBC (n = 47) is external and
     GSE181063 -- which the cache also holds, all 1,037 patients -- is not. The earlier rule keyed
     on `TCGA-<ARM>` alone and had DLBC backwards: it dropped TCGA-DLBC and scored the discovery
-    cohort as external. MESO keeps the TCGA rule: its discovery accession is not recorded and its
-    training fold overlaps TCGA-MESO.
+    cohort as external. MESO keeps the TCGA rule (TCGA_STAYS_DISCOVERY): its recorded discovery cohort
+    is MESOMICS, and its training fold overlaps TCGA-MESO.
     """
     c, a = str(cohort).upper(), str(arm).upper()
     acc = train_accession(arm).upper()
@@ -43,7 +45,7 @@ def is_discovery_cohort(cohort, arm):
     if known and c == acc:
         return True
     if c == f"TCGA-{a}":
-        return not (known and not acc.startswith("TCGA"))
+        return a in TCGA_STAYS_DISCOVERY or not (known and not acc.startswith("TCGA"))
     return False
 
 

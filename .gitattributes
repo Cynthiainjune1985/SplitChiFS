@@ -1,0 +1,6 @@
+# Shell scripts must keep LF line endings to run on Linux, whatever the platform of the commit.
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.xlsx binary
+*.gz binary

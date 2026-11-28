@@ -1,0 +1,25 @@
+metric	A	B	n	A_mean	B_mean	diff	wins	p	holm_p05
+external C	deployed	published	18	0.6347	0.5935	0.0412	15/18	0.0001068115234375	yes
+KEGG support	deployed	published	18	0.2306	0.4705	-0.2399	2/18	0.00014495849609375	yes
+KEGG support	pathway-4split	FS-method	17	0.4929	0.1956	0.2972	16/17	0.000213623046875	yes
+external AUC	deployed	published	18	0.6809	0.6285	0.0524	15/18	0.00032806396484375	yes
+HR per SD	deployed	published	18	1.6436	1.4128	0.2308	15/18	0.00032806396484375	yes
+HR per SD	deployed	FS-method	19	1.635	1.5093	0.1256	14/19	0.0016937255859375	yes
+frac_dep	pathway-4split	FS-method	17	0.1418	0.0167	0.1251	11/17	0.002862668393604114	no
+external C	deployed	FS-method	19	0.6337	0.6095	0.0243	14/19	0.005329132080078125	no
+frac_dep	deployed	published	18	0.047	0.1048	-0.0578	3/18	0.016822040672875557	no
+external AUC	deployed	FS-method	19	0.6787	0.6509	0.0278	14/19	0.049365997314453125	no
+n_enriched	deployed	published	18	2.7778	5.8025	-3.0247	5/18	0.1083831787109375	no
+n_enriched	pathway-4split	FS-method	17	3.4118	1.8529	1.5588	8/17	0.13171371691352318	no
+HR per SD	pathway-4split	FS-method	19	1.4215	1.5093	-0.0878	7/19	0.156402587890625	no
+KEGG support	deployed	FS-method	17	0.2476	0.1956	0.052	13/17	0.2068939208984375	no
+n_enriched	pathway-4split	published	18	3.7222	5.8025	-2.0803	6/18	0.2659466461059248	no
+external C	pathway-4split	FS-method	19	0.5984	0.6095	-0.011	9/19	0.4180412292480469	no
+n_enriched	deployed	FS-method	17	2.3529	1.8529	0.5	8/17	0.4849154398938481	no
+external AUC	pathway-4split	published	18	0.6361	0.6285	0.0077	9/18	0.6396942138671875	no
+external AUC	pathway-4split	FS-method	19	0.6402	0.6509	-0.0107	8/19	0.6507492065429688	no
+frac_dep	deployed	FS-method	17	0.0498	0.0167	0.0331	3/17	0.6744240722352938	no
+KEGG support	pathway-4split	published	18	0.4954	0.4705	0.0249	9/18	0.7337265014648438	no
+external C	pathway-4split	published	18	0.5977	0.5935	0.0042	10/18	0.932281494140625	no
+frac_dep	pathway-4split	published	18	0.1117	0.1048	0.0069	7/18	0.9433920568226559	no
+HR per SD	pathway-4split	published	18	1.4194	1.4128	0.0066	8/18	0.9661178588867188	no

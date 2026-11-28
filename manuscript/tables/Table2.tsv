@@ -1,0 +1,13 @@
+Comparison	Cancers	ΔC	Ahead	Wilcoxon p	95% CI, cancers resampled	95% CI, patients resampled	95% CI, both levels
+Deployed − mean published signature	18	+0.040	15/18	<0.001	+0.025 to +0.053	+0.029 to +0.051	+0.019 to +0.061
+Deployed − mean of six selectors	19	+0.024	14/19	0.004	+0.011 to +0.040	+0.015 to +0.034	+0.006 to +0.046
+Deployed − best selector per cancer (post hoc)	19	+0.008	9/19	0.568	-0.004 to +0.021	-0.002 to +0.018	-0.010 to +0.028
+Deployed − LASSO-Cox	19	+0.017	12/19	0.134	+0.003 to +0.033	+0.007 to +0.027	-0.003 to +0.040
+Deployed − SES	19	+0.016	13/19	0.045	+0.005 to +0.030	+0.006 to +0.027	-0.001 to +0.037
+Deployed − Univariate-Cox	19	+0.020	12/19	0.040	+0.006 to +0.034	+0.010 to +0.030	+0.001 to +0.041
+Deployed − RFE	19	+0.022	12/19	0.036	+0.008 to +0.038	+0.011 to +0.032	+0.003 to +0.045
+Deployed − FBED	19	+0.028	15/19	0.001	+0.014 to +0.041	+0.017 to +0.039	+0.007 to +0.050
+Deployed − Random-Forest	19	+0.043	15/19	0.002	+0.019 to +0.069	+0.032 to +0.054	+0.014 to +0.076
+Deployed − mean random panel (first 50 draws)	19	+0.058	19/19	<0.001	+0.043 to +0.076	+0.050 to +0.067	+0.038 to +0.081
+SplitChiFS pathway-seeded − mean published	17	-0.004	8/17	0.404	-0.021 to +0.015	-0.017 to +0.009	-0.028 to +0.022
+SplitChiFS pathway-seeded − mean of six selectors	18	-0.019	7/18	0.099	-0.039 to +0.000	-0.033 to -0.005	-0.047 to +0.009

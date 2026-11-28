@@ -35,10 +35,12 @@ regenerated from the staged data by `python3 scripts/21_export_ids.py`.
 | GDC (TCGA) | discovery expression + clinical for 18 of the 21 arms | https://portal.gdc.cancer.gov |
 | GDC (TARGET) | TARGET-ALL-P2 discovery cohort; MP2PRT-ALL validation | https://portal.gdc.cancer.gov |
 | GEO | the DLBC discovery series and most external cohorts | https://www.ncbi.nlm.nih.gov/geo/ |
-| ArrayExpress / BioStudies | E-MTAB-1980 (KIRC) | https://www.ebi.ac.uk/biostudies/arrayexpress |
+| ArrayExpress / BioStudies | E-MTAB-1980 (KIRC), E-MTAB-6877 (MESO) | https://www.ebi.ac.uk/biostudies/arrayexpress |
 | cBioPortal datahub | METABRIC (BRCA) | https://github.com/cBioPortal/datahub |
 | ICGC | LIRI-JP (LIHC), PACA-AU (PAAD) | https://dcc.icgc.org |
 | CGGA | mRNAseq_325, mRNAseq_693 (LGG) | http://www.cgga.org.cn/download.jsp |
+| EGA | MESOMICS, the MESO discovery cohort (controlled access) | https://ega-archive.org |
+| Publication supplement / dbGaP | the NCI mesothelioma cohort (MESO) | https://doi.org/10.1016/j.xcrm.2023.100938 |
 | DepMap | CRISPRGeneEffect + Model, for the functional-support columns | https://depmap.org/portal/download/ |
 | MSigDB | Hallmark and KEGG gene sets | https://www.gsea-msigdb.org/gsea/msigdb |
 
@@ -199,13 +201,13 @@ train 394 / held-out 100 — `ids/splits/LUSC.tsv`
 
 ### MESO
 
-*Discovery:* **not recorded in this package -- CONFIRM BEFORE SUBMISSION** (MESOMICS (pan-MPM))  
+*Discovery:* **EGAS00001004812** (EGA / MESOMICS, controlled access) — <https://ega-archive.org/studies/EGAS00001004812>  
 train 73 / held-out 19 — `ids/splits/MESO.tsv`
 
 | external cohort | accession | source | n | sample IDs |
 |---|---|---|---:|---|
-| Blum | CONFIRM BEFORE SUBMISSION | not recorded in this package | 60 | `ids/external/MESO__Blum.tsv` |
-| NCI2023 | CONFIRM BEFORE SUBMISSION | not recorded in this package | 122 | `ids/external/MESO__NCI2023.tsv` |
+| Blum | [E-MTAB-6877](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6877) | ArrayExpress | 60 | `ids/external/MESO__Blum.tsv` |
+| NCI2023 | [phs002207 (Nair et al. 2023, Tables S3 and S4)](https://doi.org/10.1016/j.xcrm.2023.100938) | dbGaP / publication supplement | 122 | `ids/external/MESO__NCI2023.tsv` |
 
 ### OV
 
@@ -277,10 +279,12 @@ train 63 / held-out 16 — `ids/splits/UVM.tsv`
    `TARGET_ALL` are the same TARGET-ALL-P2 cohort under two directory names, and their
    rows are therefore duplicates rather than independent arms; `MESO` trains on the
    MESOMICS pan-MPM set, not TCGA-MESO.
-2. **MESO accessions are not recorded in this package.** The MESOMICS discovery set and
-   the Blum and NCI2023 external cohorts are marked `CONFIRM BEFORE SUBMISSION` in
-   `ids/COHORT_INDEX.tsv`; their accessions must be filled in from the source publications
-   before the data availability statement is final.
+2. **MESO sources.** The MESOMICS discovery set is study EGAS00001004812 of the European
+   Genome-phenome Archive, which is under controlled access. `Blum` is ArrayExpress
+   E-MTAB-6877 (Blum et al., Nat Commun 2019;10:1333). `NCI2023` is the NCI mesothelioma
+   cohort of Nair et al. (Cell Rep Med 2023;4:100938): its expression and clinical data are
+   the paper's supplementary Tables S3 and S4, and its sequence data are dbGaP phs002207
+   (controlled access).
 3. **E-MTAB-1980 sample labels were restored.** The staged copy carried positional labels
    (`1`..`106`); those integers are exactly the archive's `ccRCC-<n>` numbers, so the
    exported IDs use the archive form. (This integer labelling is the same dtype quirk that

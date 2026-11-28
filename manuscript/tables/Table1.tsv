@@ -1,0 +1,20 @@
+Cancer	Discovery cohort	Training n (events)	Landmark (months)	External cohorts	External patients (events)	Panels scored	Published signatures	Deployed panel (genes)	Panel source	External C	Rank in field	p vs random
+ALL	TARGET-ALL-P2	141 (65)	60	1	1,479 (132)	15	7	ours-BALL-27 (27)	untuned	0.586	5/15	0.124
+BLCA	TCGA-BLCA	324 (142)	24	3	482 (159)	13	5	ours-BLCA (13)	untuned	0.608	4/13	0.202
+BRCA	TCGA-BRCA	809 (119)	60	4	5,819 (1,614)	14	7	ours-20 (20)	untuned	0.644	1/14	<0.002
+CESC	TCGA-CESC	231 (56)	36	2	355 (59)	15	7	ours-25 (25)	untuned	0.636	1/15	0.022
+COADREAD	TCGA-COADREAD	297 (68)	36	2	733 (260)	12	4	ours-17 (17)	untuned	0.586	7/12	0.032
+DLBC	GSE181063	829 (463)	60	4	924 (357)	14	5	ours-DLBC (16)	untuned	0.654	1/14	0.022
+HNSC	TCGA-HNSC	414 (176)	24	2	367 (145)	14	6	ours-15 (15)	untuned	0.647	1/14	0.008
+KIRC	TCGA-KIRC	424 (140)	60	2	334 (58)	14	5	ours-deployed25 (25)	author-fixed	0.731	1/14	0.044
+LAML	TCGA-LAML	118 (73)	24	5	899 (592)	12	4	ours-LAML-H (21)	author-fixed	0.585	5/12	0.052
+LGG	TCGA-LGG	372 (100)	36	5	850 (459)	12	3	ours-48 (48)	untuned	0.705	2/12	0.106
+LIHC	TCGA-LIHC	243 (104)	24	2	453 (128)	15	6	ours-12 (12)	untuned	0.697	1/15	<0.002
+LUAD	TCGA-LUAD	353 (145)	36	2	525 (279)	13	5	ours-23 (23)	untuned	0.625	7/13	0.202
+LUSC	TCGA-LUSC	394 (169)	36	3	196 (123)	13	5	ours-5 (5)	untuned	0.555	8/13	0.136
+MESO	MESOMICS (EGAS00001004812)	73 (65)	12	2	159 (107)	15	6	BIRC5+CEP55 (2)	author-fixed	0.693	1/15	<0.002
+OV	TCGA-OV	243 (147)	24	4	602 (329)	9	1	ours-34 (34)	untuned	0.558	4/9	0.138
+PAAD	TCGA-PAAD	127 (74)	24	3	280 (191)	9	0	ours (6)	untuned	0.617	1/9	<0.002
+SKCM	TCGA-SKCM	366 (176)	48	3	333 (167)	14	6	ours-25 (MS panel) (25)	author-fixed	0.600	6/14	0.478
+STAD	TCGA-STAD	292 (124)	24	3	894 (442)	11	3	ours-12 (12)	untuned	0.570	9/11	0.286
+UVM	TCGA-UVM	63 (23)	24	1	63 (35)	10	2	ours-17 (17)	untuned	0.732	2/10	0.084

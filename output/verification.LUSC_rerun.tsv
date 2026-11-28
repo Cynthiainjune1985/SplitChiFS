@@ -1,0 +1,10 @@
+arm	item	n	status	detail
+LUSC	deployed panel	5	PASS	
+LUSC	FS: LASSO-Cox	20	PASS	
+LUSC	FS: Univariate-Cox	20	PASS	
+LUSC	FS: Random-Forest	20	PASS	
+LUSC	FS: RFE	20	PASS	
+LUSC	FS: FBED	20	PASS	
+LUSC	FS: SES	20	PASS	
+LUSC	pathway-4split panel20	14	PASS	
+LUSC	benchmark mean C	12	PASS	

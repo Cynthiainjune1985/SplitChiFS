@@ -162,11 +162,12 @@ Running steps 2 and 3 needs three folders beside the code:
 
 `MANIFEST.sha256` lists every file of the three folders with its checksum.
 
-[DATA ARCHIVE: not yet deposited. Once these folders are deposited with a DOI, give the link here;
-`ARCHIVE_URL=<link> ./scripts/fetch_data.sh` then downloads them and checks every file against
-`MANIFEST.sha256`.]
+The three folders are not deposited, because the expression and clinical data are not
+redistributed. To run steps 2 and 3, rebuild them from the public archives as described next.
 
-**Rebuilding them from the public archives.** Every source dataset is public. `DATA_AVAILABILITY.md`
+**Rebuilding them from the public archives.** Every source dataset is held by a public archive. One of
+them, the MESOMICS mesothelioma cohort, is under controlled access at the European Genome-phenome
+Archive (EGAS00001004812). `DATA_AVAILABILITY.md`
 gives the accession and URL of every cohort, and `ids/` lists exactly which samples were used and in
 which fold. The scripts that prepared the cohorts are in `data_preparation/` and
 `discovery/<CANCER>/00_*.py`. Several of them read intermediate files of the original machine, and no
@@ -180,7 +181,7 @@ build script is included for these external cohorts:
 - OV: GSE17260, GSE26712, GSE30161, GSE32062
 
 A rebuild from the public archives will therefore be close to the reported tables, but not
-identical; the deposited folders are needed for an exact reproduction.
+identical.
 
 ## Paths inside the per-cancer scripts
 

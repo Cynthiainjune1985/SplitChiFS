@@ -1,0 +1,17 @@
+Panel	Compared with (class mean)	Axis	Kind	Cancers	Mean difference	Ahead	Wilcoxon p	Holm (8 tests per panel)
+Deployed	published signatures	external C	accuracy	18	+0.040	15/18	<0.001	pass
+Deployed	published signatures	KEGG support	biology	18	-0.188	4/18	0.001	pass
+Deployed	six selectors	external C	accuracy	19	+0.024	14/19	0.004	pass
+Deployed	published signatures	frac_dep	biology	18	-0.057	3/18	0.019	—
+Deployed	published signatures	n_enriched	biology	18	-1.43	5/18	0.154	—
+Deployed	six selectors	KEGG support	biology	19	+0.033	12/19	0.352	—
+Deployed	six selectors	n_enriched	biology	19	+0.47	10/19	0.490	—
+Deployed	six selectors	frac_dep	biology	19	+0.030	3/19	0.859	—
+SplitChiFS pathway-seeded	six selectors	KEGG support	biology	18	+0.216	17/18	<0.001	pass
+SplitChiFS pathway-seeded	six selectors	frac_dep	biology	18	+0.114	11/18	0.003	pass
+SplitChiFS pathway-seeded	six selectors	external C	accuracy	18	-0.019	7/18	0.099	—
+SplitChiFS pathway-seeded	six selectors	n_enriched	biology	18	+1.16	8/18	0.209	—
+SplitChiFS pathway-seeded	published signatures	external C	accuracy	17	-0.004	8/17	0.404	—
+SplitChiFS pathway-seeded	published signatures	n_enriched	biology	17	-0.14	7/17	0.660	—
+SplitChiFS pathway-seeded	published signatures	KEGG support	biology	17	+0.027	8/17	0.678	—
+SplitChiFS pathway-seeded	published signatures	frac_dep	biology	17	+0.015	7/17	0.877	—
