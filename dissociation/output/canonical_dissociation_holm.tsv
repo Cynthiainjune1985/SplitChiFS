@@ -1,0 +1,17 @@
+source	vs	axis	kind	n	mean_diff	ahead	p	holm
+deployed	published	external C	accuracy	18	0.04021837591413678	15	0.0001068115234375	PASS
+deployed	published	KEGG support	biology	18	-0.1877186507936508	4	0.00128936767578125	PASS
+deployed	FS-method	external C	accuracy	19	0.024324353518799458	14	0.003917694091796875	PASS
+deployed	published	frac_dep	biology	18	-0.056803161375661375	3	0.019117271543546473	fail
+deployed	published	n_enriched	biology	18	-1.4288359788359788	5	0.15404510498046875	fail
+deployed	FS-method	KEGG support	biology	19	0.03312543859649123	12	0.3524589538574219	fail
+deployed	FS-method	n_enriched	biology	19	0.47368421052631576	10	0.48996734619140625	fail
+deployed	FS-method	frac_dep	biology	19	0.029953508771929826	3	0.8589549227374824	fail
+pathway	FS-method	KEGG support	biology	18	0.21614907407407408	17	0.00019073486328125	PASS
+pathway	FS-method	frac_dep	biology	18	0.1138861111111111	11	0.002862668393604114	PASS
+pathway	FS-method	external C	accuracy	18	-0.018756263122637958	7	0.0987396240234375	fail
+pathway	FS-method	n_enriched	biology	18	1.1574074074074072	8	0.2094833893966752	fail
+pathway	published	external C	accuracy	17	-0.003889740131097493	8	0.4037628173828125	fail
+pathway	published	n_enriched	biology	17	-0.1431372549019607	7	0.6601750398175236	fail
+pathway	published	KEGG support	biology	17	0.026875210084033624	8	0.677703857421875	fail
+pathway	published	frac_dep	biology	17	0.015209257703081229	7	0.8767217432348915	fail
