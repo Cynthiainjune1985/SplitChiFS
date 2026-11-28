@@ -1,0 +1,13 @@
+panel	n_genes	n_enriched	min_q	n_cancer_pathway_genes	drivers	biological_support	top_pathways
+Hans-3	3	0		2	BCL6,IRF4	1.0	
+MYC-BCL2	2	6	0.0002	2	BCL2,MYC	1.0	hsa04630_JAK-STAT_signaling_pathway;hsa05169_Epstein-Barr_virus_infection;hsa05207_Chemical_carcinogenesis_receptor activation;hsa05206_MicroRNAs_in_cancer
+Lossos-6	6	13	0.0001	5	BCL2,BCL6	1.0	hsa05202_Transcriptional_misregulation_in_cancer;hsa04510_Focal_adhesion;hsa04151_PI3K-Akt_signaling_pathway;hsa04340_Hedgehog_signaling_pathway
+Lymph2Cx-COO	15	0	0.237	4	IRF4,PIM1	0.333	
+RFE	15	3	0.0001	2		0.267	hsa04660_T_cell_receptor_signaling_pathway;hsa04514_Cell_adhesion_molecules;hsa04640_Hematopoietic_cell_lineage
+FBED	15	3	0.0104	3		0.267	hsa04921_Oxytocin_signaling_pathway;hsa05169_Epstein-Barr_virus_infection;hsa05166_Human_T-cell_leukemia_virus_1_infection
+Univariate-Cox	15	3	0.0001	2		0.267	hsa04660_T_cell_receptor_signaling_pathway;hsa04514_Cell_adhesion_molecules;hsa04640_Hematopoietic_cell_lineage
+ours-DLBC	16	2	0.0047	3		0.25	hsa04640_Hematopoietic_cell_lineage;hsa04514_Cell_adhesion_molecules
+SES	15	4	0.0001	3		0.2	hsa04640_Hematopoietic_cell_lineage;hsa04660_T_cell_receptor_signaling_pathway;hsa04612_Antigen_processing_and_presentation;hsa04514_Cell_adhesion_molecules
+LASSO-Cox	15	3	0.0035	2		0.2	hsa04640_Hematopoietic_cell_lineage;hsa04660_T_cell_receptor_signaling_pathway;hsa04514_Cell_adhesion_molecules
+Random-Forest	15	0		1		0.067	
+MKI67-only	1	0		0		0.0	

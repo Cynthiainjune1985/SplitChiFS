@@ -1,0 +1,85 @@
+{
+ "ours-25": [
+  "ANKRD34B",
+  "ARSE",
+  "C1orf173",
+  "C5orf38",
+  "CACNA1D",
+  "CLDN1",
+  "COL11A1",
+  "CRYM",
+  "CYP4B1",
+  "DMRT2",
+  "ELOVL4",
+  "FOXA3",
+  "FOXC2",
+  "GSTT1",
+  "KLHDC7B",
+  "PEG10",
+  "RRAD",
+  "SEMA3A",
+  "SLURP1",
+  "SORBS2",
+  "SOX21",
+  "TRIM54",
+  "TSIX",
+  "WISP2",
+  "ZNF711"
+ ],
+ "Glycolysis-Cai6": [
+  "GOT1",
+  "HSPA5",
+  "ANGPTL4",
+  "PFKM",
+  "PFKFB4",
+  "IER3"
+ ],
+ "Ferroptosis-Qin4": [
+  "VEGFA",
+  "CA9",
+  "DERL3",
+  "RNF130"
+ ],
+ "Cuproptosis-Lei7": [
+  "ATP7A",
+  "DBT",
+  "DLAT",
+  "FDX1",
+  "GCSH",
+  "LIPT1",
+  "PDHA1"
+ ],
+ "Immune7-Dai": [
+  "NRP1",
+  "ICOS",
+  "DES",
+  "HCK",
+  "IGF2R",
+  "SERPINA3",
+  "TNF"
+ ],
+ "Inflammatory5-Wu": [
+  "ITGA5",
+  "SLC7A1",
+  "GCH1",
+  "LCK",
+  "TNFRSF9"
+ ],
+ "Immune3-Zuo": [
+  "CD3E",
+  "CD3D",
+  "LCK"
+ ],
+ "Ayers-IFNg-10": [
+  "IFNG",
+  "STAT1",
+  "CCR5",
+  "CXCL9",
+  "CXCL10",
+  "CXCL11",
+  "IDO1",
+  "PRF1",
+  "GZMA",
+  "HLA-DRA"
+ ]
+}

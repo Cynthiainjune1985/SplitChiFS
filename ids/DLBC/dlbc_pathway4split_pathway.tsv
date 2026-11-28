@@ -1,0 +1,15 @@
+panel	kind	n	n_enriched	min_q	n_cancer_pathway_genes	n_drivers	drivers	biological_support
+Hans-3	published	3	0		2	2	BCL6,IRF4	1.0
+Lossos-6	published	6	13	0.0001	5	2	BCL2,BCL6	1.0
+MYC-BCL2	published	2	6	0.0002	2	2	BCL2,MYC	1.0
+pathway-4split-10	pathway-4split	10	4	0.004	2	0		0.6
+pathway-4split-20	pathway-4split	15	11	0.0	3	0		0.533
+Lymph2Cx-COO	published	15	0	0.237	4	2	IRF4,PIM1	0.333
+Univariate-Cox	FS-method	15	3	0.0001	2	0		0.267
+RFE	FS-method	15	3	0.0001	2	0		0.267
+FBED	FS-method	15	3	0.0104	3	0		0.267
+ours-DLBC	deployed	16	2	0.0047	3	0		0.25
+SES	FS-method	15	4	0.0001	3	0		0.2
+LASSO-Cox	FS-method	15	3	0.0035	2	0		0.2
+Random-Forest	FS-method	15	0		1	0		0.067
+MKI67-only	published	1	0		0	0		0.0

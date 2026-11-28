@@ -1,0 +1,13 @@
+panel	kind	n	mapped	mean_effect_pan	frac_dep_pan	mean_effect_bowel	frac_dep_bowel
+Oncotype-colon-7	published	7	7	-0.329	0.143	-0.374	0.286
+ColDx-537	published	537	468	-0.174	0.12	-0.176	0.124
+ColoPrint-17	published	17	16	-0.079	0.062	-0.068	0.062
+ours-17	deployed	17	16	0.009	0.0	-0.0	0.0
+Random-Forest	FS-method	20	18	-0.031	0.0	-0.034	0.0
+Univariate-Cox	FS-method	20	19	-0.001	0.0	-0.004	0.0
+LASSO-Cox	FS-method	20	19	0.028	0.0	0.041	0.0
+RFE	FS-method	20	16	0.001	0.0	-0.001	0.0
+SES	FS-method	20	18	0.001	0.0	-0.001	0.0
+FBED	FS-method	20	18	0.026	0.0	0.037	0.0
+MKI67-only	published	1	1	-0.204	0.0	-0.214	0.0
+pathway-4split-20	pathway-4split	7	7	-0.06	0.0	-0.048	0.0

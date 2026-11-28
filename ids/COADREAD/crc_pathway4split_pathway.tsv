@@ -1,0 +1,13 @@
+panel	kind	n	n_enriched	min_q	n_cancer_pathway_genes	n_drivers	drivers	biological_support
+pathway-4split-20	pathway-4split	7	1	0.0767	2	0		0.571
+Oncotype-colon-7	published	7	8	0.0001	3	0		0.571
+FBED	FS-method	20	2	0.0061	2	0		0.3
+ColoPrint-17	published	17	9	0.0027	4	0		0.294
+LASSO-Cox	FS-method	20	2	0.0162	3	0		0.25
+ours-17	deployed	17	2	0.0038	3	0		0.235
+Univariate-Cox	FS-method	20	1	0.0895	3	0		0.15
+ColDx-537	published	537	0	0.1142	58	1	TCF7L2	0.108
+Random-Forest	FS-method	20	3	0.0112	2	0		0.1
+RFE	FS-method	20	0		2	0		0.1
+SES	FS-method	20	0	0.3969	2	0		0.1
+MKI67-only	published	1	0		0	0		0.0

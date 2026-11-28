@@ -1,0 +1,13 @@
+panel	kind	n	n_enriched	min_q	n_cancer_pathway_genes	n_drivers	drivers	biological_support
+LSC6	published	6	2	0.0039	3	0		0.833
+pathway-4split-20	pathway-4split	3	1	0.023	0	0		0.667
+HighRisk-5	published	5	1	0.0015	3	1	WT1	0.6
+ours-LAML-H	deployed	21	5	0.0513	7	0		0.429
+LSC17	published	17	1	0.0222	3	0		0.235
+SES	FS-method	15	2	0.0127	2	0		0.2
+LASSO-Cox	FS-method	15	1	0.0178	3	0		0.2
+Random-Forest	FS-method	15	0		3	0		0.2
+Univariate-Cox	FS-method	15	1	0.0178	2	0		0.133
+FBED	FS-method	15	1	0.0127	1	0		0.133
+RFE	FS-method	15	1	0.0089	2	0		0.133
+MKI67-only	published	1	0		0	0		0.0

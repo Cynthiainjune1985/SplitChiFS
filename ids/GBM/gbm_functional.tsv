@@ -1,0 +1,11 @@
+arm	panel	n	mapped	frac_dep_pan	frac_dep_lineage	mean_effect_pan	n_enriched	n_drivers	biological_support	lineage	universe_source	panels_json
+GBM	ours-17	17	16	0.0	0.0	0.013	2	1	0.294	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	Colman9	9	9	0.0	0.0	0.029	0	0	0.111	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	PPIC-EMP3-CHI3L1	3	3	0.0	0.0	0.035	0	0	0.333	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	LASSO-Cox	20	19	0.0	0.053	0.009	0	0	0.1	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	Univariate-Cox	20	19	0.0	0.0	0.005	1	0	0.25	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	Random-Forest	20	18	0.0	0.0	0.04	4	0	0.2	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	RFE	20	19	0.0	0.0	0.029	0	0	0.15	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	FBED	20	19	0.0	0.053	-0.008	4	0	0.2	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	SES	20	18	0.0	0.0	0.013	0	0	0.1	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	pathway-4split-20	20	20	0.0	0.0	-0.039	28	0	0.75	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv

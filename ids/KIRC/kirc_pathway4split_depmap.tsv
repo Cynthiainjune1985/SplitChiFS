@@ -1,0 +1,16 @@
+panel	kind	n	mapped	mean_effect_pan	frac_dep_pan	mean_effect_kidney	frac_dep_kidney
+m6A-3	published	3	3	-0.517	0.667	-0.548	0.667
+Ferroptosis-5	published	5	5	-0.667	0.4	-0.716	0.6
+pathway-4split-20	pathway-4split	20	20	-0.276	0.1	-0.282	0.15
+pathway-4split-10	pathway-4split	10	10	-0.287	0.1	-0.28	0.1
+Ferroptosis-11	published	11	11	-0.264	0.091	-0.274	0.182
+ours-KIRC	deployed	26	24	-0.012	0.0	-0.008	0.0
+ours-deployed25	deployed	25	17	-0.011	0.0	-0.013	0.0
+Random-Forest	FS-method	25	21	-0.035	0.0	-0.027	0.0
+Univariate-Cox	FS-method	25	20	-0.027	0.0	-0.028	0.0
+LASSO-Cox	FS-method	25	24	-0.061	0.0	-0.055	0.0
+RFE	FS-method	25	20	-0.017	0.0	-0.016	0.0
+ClearCode34	published	34	31	0.006	0.0	0.007	0.0
+SES	FS-method	25	22	-0.017	0.0	-0.013	0.0
+FBED	FS-method	25	22	0.006	0.0	0.012	0.0
+Oncotype-RCC	published	11	11	-0.011	0.0	-0.02	0.0

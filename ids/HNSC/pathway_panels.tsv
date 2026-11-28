@@ -1,0 +1,15 @@
+panel	n_genes	n_enriched	min_q	n_cancer_pathway_genes	drivers	biological_support	top_pathways
+Ayers-IFNg10	10	19	0.0	3		0.8	hsa04062_Chemokine_signaling_pathway;hsa04060_Cytokine-cytokine_receptor_interaction;hsa04061_Viral_protein_interaction_with_cytokine_and_cytokine_receptor;hsa04620_Toll-like_receptor_signaling_pathway
+pathway4split-6	6	1	0.0	2		0.667	hsa04146_Peroxisome
+DAHANCA-Hypoxia15	14	7	0.0	3		0.643	hsa04066_HIF-1_signaling_pathway;hsa00051_Fructose_and_mannose_metabolism;hsa00330_Arginine_and_proline_metabolism;hsa05230_Central_carbon_metabolism_in_cancer
+Immune6	6	2	0.0003	3		0.5	hsa05202_Transcriptional_misregulation_in_cancer;hsa05206_MicroRNAs_in_cancer
+EMT9	9	6	0.0004	4		0.444	hsa04933_AGE-RAGE_signaling_pathway_in_diabetic_complications;hsa04668_TNF_signaling_pathway;hsa04310_Wnt_signaling_pathway;hsa04151_PI3K-Akt_signaling_pathway
+HNSCCSig7	7	3	0.0003	1		0.429	hsa04530_Tight_junction;hsa05130_Pathogenic_Escherichia_coli_infection;hsa04810_Regulation_of_actin_cytoskeleton
+SES-12	15	4	0.0009	5		0.333	hsa05200_Pathways_in_cancer;hsa05418_Fluid_shear_stress_and_atherosclerosis;hsa04218_Cellular_senescence;hsa05022_Pathways_of_neurodegeneration
+ours-15	15	2	0.0007	3		0.2	hsa04218_Cellular_senescence;hsa04390_Hippo_signaling_pathway
+RFE-12	15	0		3		0.2	
+LASSO-Cox-12	15	0		2		0.133	
+Random-Forest-12	15	1	0.0008	2		0.133	hsa04310_Wnt_signaling_pathway
+Univariate-Cox-12	15	0		2		0.133	
+FBED-12	15	1	0.0008	2		0.133	hsa04310_Wnt_signaling_pathway
+Glycolysis3	3	0		0		0.0	

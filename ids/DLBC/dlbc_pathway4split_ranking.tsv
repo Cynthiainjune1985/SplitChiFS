@@ -1,0 +1,15 @@
+panel	kind	n	mapped	frac_dep_pan	frac_dep_lymphoid	biological_support	meanC_ext	held-out	GSE10846	GSE87371	GSE32918	TCGA-DLBC
+ours-DLBC	deployed	16	14	0.0	0.0	0.25	0.654	0.64	0.619	0.671	0.606	0.719
+LASSO-Cox	FS-method	15	13	0.0	0.0	0.2	0.649	0.639	0.612	0.647	0.627	0.711
+SES	FS-method	15	13	0.0	0.0	0.2	0.646	0.628	0.631	0.65	0.627	0.674
+FBED	FS-method	15	13	0.0	0.0	0.267	0.642	0.625	0.613	0.618	0.646	0.69
+RFE	FS-method	15	13	0.0	0.0	0.267	0.624	0.603	0.641	0.645	0.56	0.649
+Random-Forest	FS-method	15	12	0.0	0.0	0.067	0.622	0.647	0.572	0.64	0.586	0.69
+Univariate-Cox	FS-method	15	13	0.0	0.0	0.267	0.618	0.606	0.65	0.621	0.562	0.64
+Lossos-6	published	6	6	0.0	0.0	1.0	0.61	0.566	0.607	0.63	0.545	0.657
+Hans-3	published	3	3	0.0	0.333	1.0	0.596	0.581	0.628	0.584	0.582	0.591
+Lymph2Cx-COO	published	15	15	0.0	0.067	0.333	0.592	0.618	0.652	0.642	0.543	0.529
+pathway-4split-10	pathway-4split	10	10	0.2	0.2	0.6	0.589	0.583	0.614	0.572	0.604	0.566
+MYC-BCL2	published	2	2	0.5	0.5	1.0	0.588	0.532	0.598	0.629	0.586	0.541
+pathway-4split-20	pathway-4split	15	15	0.133	0.133	0.533	0.586	0.592	0.614	0.571	0.607	0.55
+MKI67-only	published	1	1	0.0	0.0	0.0	0.509	0.543	0.547	0.564	0.539	0.388

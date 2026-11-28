@@ -1,0 +1,16 @@
+panel	kind	n	n_enriched	min_q	n_cancer_pathway_genes	n_drivers	drivers	biological_support
+Oncotype-RCC	published	11	22	0.0001	5	0		0.727
+Ferroptosis-11	published	11	5	0.0	2	0		0.636
+pathway-4split-20	pathway-4split	20	7	0.0001	3	0		0.45
+Ferroptosis-5	published	5	1	0.0	1	0		0.4
+ClearCode34	published	34	9	0.0062	7	1	EPAS1	0.324
+Univariate-Cox	FS-method	25	2	0.0852	3	0		0.28
+ours-deployed25	deployed	25	5	0.0004	0	0		0.24
+SES	FS-method	25	1	0.0007	2	0		0.2
+RFE	FS-method	25	1	0.0197	2	0		0.16
+ours-KIRC	deployed	26	2	0.0071	1	0		0.154
+LASSO-Cox	FS-method	25	2	0.0096	1	0		0.12
+Random-Forest	FS-method	25	0		3	0		0.12
+pathway-4split-10	pathway-4split	10	0	0.1438	1	0		0.1
+FBED	FS-method	25	0		1	0		0.04
+m6A-3	published	3	0		0	0		0.0

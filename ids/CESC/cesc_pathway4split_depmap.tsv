@@ -1,0 +1,10 @@
+panel	kind	n	mapped	mean_effect_pan	frac_dep_pan	mean_effect_cervix	frac_dep_cervix
+Glycolysis-Cai6	published	6	6	-0.303	0.167	-0.345	0.167
+ours-25	deployed	25	19	-0.016	0.0	-0.031	0.0
+Ferroptosis-Qin4	published	4	4	-0.028	0.0	-0.03	0.0
+Cuproptosis-Lei7	published	7	7	-0.149	0.0	-0.134	0.0
+Immune7-Dai	published	7	7	0.012	0.0	0.012	0.0
+Inflammatory5-Wu	published	5	5	-0.123	0.0	-0.106	0.0
+Immune3-Zuo	published	3	3	-0.045	0.0	-0.027	0.0
+Ayers-IFNg-10	published	10	10	0.02	0.0	-0.001	0.0
+pathway-4split-20	pathway-4split	5	4	-0.055	0.0	-0.042	0.0

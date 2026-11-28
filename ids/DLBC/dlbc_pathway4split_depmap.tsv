@@ -1,0 +1,15 @@
+panel	kind	n	mapped	mean_effect_pan	frac_dep_pan	mean_effect_lymphoid	frac_dep_lymphoid
+MYC-BCL2	published	2	2	-0.89	0.5	-1.173	0.5
+pathway-4split-10	pathway-4split	10	10	-0.348	0.2	-0.335	0.2
+pathway-4split-20	pathway-4split	15	15	-0.269	0.133	-0.275	0.133
+Univariate-Cox	FS-method	15	13	0.035	0.0	0.032	0.0
+ours-DLBC	deployed	16	14	0.011	0.0	0.02	0.0
+LASSO-Cox	FS-method	15	13	0.004	0.0	-0.0	0.0
+FBED	FS-method	15	13	-0.065	0.0	-0.064	0.0
+RFE	FS-method	15	13	0.029	0.0	0.024	0.0
+Random-Forest	FS-method	15	12	0.004	0.0	0.003	0.0
+SES	FS-method	15	13	0.013	0.0	0.006	0.0
+Lymph2Cx-COO	published	15	15	0.002	0.0	-0.053	0.067
+Hans-3	published	3	3	-0.08	0.0	-0.421	0.333
+Lossos-6	published	6	6	-0.05	0.0	-0.176	0.0
+MKI67-only	published	1	1	-0.204	0.0	-0.231	0.0

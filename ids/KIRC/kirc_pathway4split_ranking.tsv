@@ -1,0 +1,16 @@
+panel	kind	n	mapped	frac_dep_pan	frac_dep_kidney	biological_support	meanC_clean	TCGA-unseen	EMTAB1980	CPTAC	GSE29609
+ours-deployed25	deployed	25	17	0.0	0.0	0.24	0.73	0.696	0.759	0.702	0.334
+Oncotype-RCC	published	11	11	0.0	0.0	0.727	0.72	0.613	0.745	0.696	0.422
+ours-KIRC	deployed	26	24	0.0	0.0	0.154	0.696	0.708	0.726	0.666	0.336
+FBED	FS-method	25	22	0.0	0.0	0.04	0.695	0.703	0.717	0.673	0.377
+RFE	FS-method	25	20	0.0	0.0	0.16	0.692	0.696	0.73	0.653	0.384
+SES	FS-method	25	22	0.0	0.0	0.2	0.683	0.699	0.722	0.645	0.379
+Univariate-Cox	FS-method	25	20	0.0	0.0	0.28	0.683	0.701	0.722	0.645	0.392
+LASSO-Cox	FS-method	25	24	0.0	0.0	0.12	0.679	0.705	0.723	0.635	0.364
+Ferroptosis-11	published	11	11	0.091	0.182	0.636	0.669	0.647	0.617	0.721	0.47
+ClearCode34	published	34	31	0.0	0.0	0.324	0.667	0.671	0.744	0.591	0.36
+Random-Forest	FS-method	25	21	0.0	0.0	0.12	0.651	0.696	0.666	0.635	0.3
+pathway-4split-20	pathway-4split	20	20	0.1	0.15	0.45	0.63	0.661	0.582	0.678	0.364
+Ferroptosis-5	published	5	5	0.4	0.6	0.4	0.623	0.632	0.545	0.701	0.478
+pathway-4split-10	pathway-4split	10	10	0.1	0.1	0.1	0.599	0.659	0.523	0.675	0.392
+m6A-3	published	3	3	0.667	0.667	0.0	0.597	0.667	0.591	0.603	0.571

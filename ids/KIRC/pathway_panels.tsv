@@ -1,0 +1,13 @@
+panel	n_genes	n_enriched	min_q	n_cancer_pathway_genes	drivers	biological_support	top_pathways
+Oncotype-RCC	11	22	0.0001	5		0.727	hsa05163_Human_cytomegalovirus_infection;hsa04061_Viral_protein_interaction_with_cytokine_and_cytokine_receptor;hsa04066_HIF-1_signaling_pathway;hsa04668_TNF_signaling_pathway
+Ferroptosis-11	11	5	0.0	2		0.636	hsa04216_Ferroptosis;hsa05230_Central_carbon_metabolism_in_cancer;hsa05206_MicroRNAs_in_cancer;hsa05200_Pathways_in_cancer
+ClearCode34	34	9	0.0062	7	EPAS1	0.324	hsa00512_Mucin_type_O-glycan_biosynthesis;hsa05418_Fluid_shear_stress_and_atherosclerosis;hsa00514_Other_types_of_O-glycan_biosynthesis;hsa04670_Leukocyte_transendothelial_migration
+Univariate-Cox	25	2	0.0852	3		0.28	hsa04151_PI3K-Akt_signaling_pathway;hsa01100_Metabolic_pathways
+ours-deployed25	25	5	0.0004	0		0.24	hsa04976_Bile_secretion;hsa00040_Pentose_and_glucuronate_interconversions;hsa00980_Metabolism_of_xenobiotics_by_cytochrome_P450;hsa03320_PPAR_signaling_pathway
+SES	25	1	0.0007	2		0.2	hsa04974_Protein_digestion_and_absorption
+RFE	25	1	0.0197	2		0.16	hsa04974_Protein_digestion_and_absorption
+ours-KIRC	26	2	0.0071	1		0.154	hsa05412_Arrhythmogenic_right_ventricular_cardiomyopathy;hsa04974_Protein_digestion_and_absorption
+LASSO-Cox	25	2	0.0096	1		0.12	hsa05412_Arrhythmogenic_right_ventricular_cardiomyopathy;hsa04972_Pancreatic_secretion
+Random-Forest	25	0		3		0.12	
+FBED	25	0		1		0.04	
+m6A-3	3	0		0		0.0	

@@ -1,0 +1,11 @@
+panel	n_genes	n_in_tcga	C_GSE44001	C_GSE52903	mean_C
+ours-24	25	25	0.666	0.606	0.636
+Inflammatory5-Wu	5	5	0.55	0.72	0.635
+Ferroptosis-Qin4	4	4	0.596	0.632	0.614
+Glycolysis-Cai6	6	6	0.465	0.679	0.572
+naive-24	25	25	0.52	0.593	0.556
+Ayers-IFNg-10	10	10	0.536	0.573	0.555
+Immune3-Zuo	3	3	0.49	0.601	0.546
+Immune7-Dai	7	7	0.573	0.513	0.543
+random-24	25	24	0.395	0.581	0.488
+Cuproptosis-Lei7	7	7	0.49	0.424	0.457
