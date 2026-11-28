@@ -1,0 +1,7 @@
+claim	axis	n_arms	mean_diff	ci_lo	ci_hi	arms_won	p	p_holm	verdict	verdict_uncorrected
+deployed vs FS-method	C	19	0.024	0.0091	0.039	14	0.0071	0.0214	higher	higher
+deployed vs FS-method	frac_dep	17	0.0331	-0.0034	0.0958	3	0.6744	0.6744	no difference	no difference
+deployed vs FS-method	KEGG support	17	0.052	-0.0271	0.1283	13	0.2069	0.4138	no difference	no difference
+pathway-4split vs published	C	18	0.0037	-0.0142	0.0238	10	0.9323	1.0	no difference	no difference
+pathway-4split vs published	frac_dep	18	0.0069	-0.0531	0.0718	7	0.9434	0.9434	no difference	no difference
+pathway-4split vs published	KEGG support	18	0.0249	-0.0837	0.1343	9	0.7337	1.0	no difference	no difference
