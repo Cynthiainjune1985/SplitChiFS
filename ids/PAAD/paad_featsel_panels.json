@@ -1,0 +1,58 @@
+{
+ "ours": [
+  "AL161431.1",
+  "ALPP",
+  "DKK1",
+  "DSG3",
+  "EREG",
+  "SERPINB5"
+ ],
+ "LASSO-Cox-12": [
+  "AL161431.1",
+  "KRT7",
+  "DSG3",
+  "ITGB6",
+  "GJB3",
+  "AC245041.1"
+ ],
+ "Univariate-Cox-12": [
+  "UPK2",
+  "AL161431.1",
+  "DSG3",
+  "UCA1",
+  "ALPP",
+  "AC245041.1"
+ ],
+ "Random-Forest-12": [
+  "WNT10A",
+  "UPK2",
+  "DSG3",
+  "AC245041.1",
+  "SULT1E1",
+  "UGT2B7"
+ ],
+ "RFE-12": [
+  "KRT7",
+  "ITGB6",
+  "GJB3",
+  "AHNAK2",
+  "DKK1",
+  "SERPINB5"
+ ],
+ "FBED-12": [
+  "PRSS33",
+  "DSG3",
+  "FOXJ1",
+  "GDA",
+  "UPK2",
+  "KRT7"
+ ],
+ "SES-12": [
+  "KRT7",
+  "DSG3",
+  "AL161431.1",
+  "SMIM32",
+  "SERPINB7",
+  "ERAP2"
+ ]
+}

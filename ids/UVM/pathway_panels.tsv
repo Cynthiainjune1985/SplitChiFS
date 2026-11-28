@@ -1,0 +1,5 @@
+panel	n_genes	n_enriched	min_q	n_cancer_pathway_genes	drivers	biological_support	top_pathways
+PRAME-only	1	0		0	PRAME	1.0	
+pathway4split-2	2	0		1		0.5	
+ours-17	17	1	0.0088	1	PRAME	0.235	hsa01100_Metabolic_pathways
+DecisionDx-UM-12	12	1	0.0004	2		0.167	hsa04390_Hippo_signaling_pathway

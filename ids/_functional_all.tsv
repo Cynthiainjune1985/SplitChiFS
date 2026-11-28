@@ -1,0 +1,205 @@
+arm	panel	n	mapped	frac_dep_pan	frac_dep_lineage	mean_effect_pan	n_enriched	n_drivers	biological_support	lineage	universe_source	panels_json
+ALL	ours-BALL-27	27	23	0.087	0.087	-0.17	10	1	0.444	Lymphoid	own (tall_log2tpm.tsv)	benchmark_panels.json, all_pathway4split_panel20.tsv
+ALL	LASSO-Cox-20	20	18	0.111	0.111	-0.197	4	1	0.3	Lymphoid	own (tall_log2tpm.tsv)	benchmark_panels.json, all_pathway4split_panel20.tsv
+ALL	Univariate-Cox-20	20	19	0.053	0.105	-0.115	21	2	0.55	Lymphoid	own (tall_log2tpm.tsv)	benchmark_panels.json, all_pathway4split_panel20.tsv
+ALL	Random-Forest-20	20	15	0.067	0.067	-0.107	1	1	0.15	Lymphoid	own (tall_log2tpm.tsv)	benchmark_panels.json, all_pathway4split_panel20.tsv
+ALL	RFE-20	20	20	0.05	0.1	-0.109	15	1	0.4	Lymphoid	own (tall_log2tpm.tsv)	benchmark_panels.json, all_pathway4split_panel20.tsv
+ALL	FBED-20	20	19	0.263	0.263	-0.378	3	0	0.25	Lymphoid	own (tall_log2tpm.tsv)	benchmark_panels.json, all_pathway4split_panel20.tsv
+ALL	SES-20	20	17	0.0	0.0	-0.011	2	1	0.15	Lymphoid	own (tall_log2tpm.tsv)	benchmark_panels.json, all_pathway4split_panel20.tsv
+ALL	Kang-2010-RFS	29	27	0.037	0.037	-0.066	3	0	0.207	Lymphoid	own (tall_log2tpm.tsv)	benchmark_panels.json, all_pathway4split_panel20.tsv
+ALL	Kang-2010-MRD	16	13	0.0	0.154	-0.027	0	0	0.0	Lymphoid	own (tall_log2tpm.tsv)	benchmark_panels.json, all_pathway4split_panel20.tsv
+ALL	Flotho-2007-prolif	13	10	0.5	0.5	-0.902	5	0	0.462	Lymphoid	own (tall_log2tpm.tsv)	benchmark_panels.json, all_pathway4split_panel20.tsv
+ALL	Ph-like-15 (LDA)	15	12	0.0	0.0	0.027	2	1	0.2	Lymphoid	own (tall_log2tpm.tsv)	benchmark_panels.json, all_pathway4split_panel20.tsv
+ALL	Ph-like-8 (LDA)	8	5	0.0	0.0	0.031	1	1	0.25	Lymphoid	own (tall_log2tpm.tsv)	benchmark_panels.json, all_pathway4split_panel20.tsv
+ALL	CRLF2-only	1	0				0	1	1.0	Lymphoid	own (tall_log2tpm.tsv)	benchmark_panels.json, all_pathway4split_panel20.tsv
+ALL	MKI67-only	1	1	0.0	0.0	-0.204	0	0	0.0	Lymphoid	own (tall_log2tpm.tsv)	benchmark_panels.json, all_pathway4split_panel20.tsv
+ALL	pathway-4split-20	16	16	0.188	0.25	-0.311	9	0	0.5	Lymphoid	own (tall_log2tpm.tsv)	benchmark_panels.json, all_pathway4split_panel20.tsv
+BLCA	ours-BLCA	13	10	0.0	0.0	0.018	2	0	0.231	Bladder/Urinary Tract	fallback (Xena HiSeqV2 via LUSC)	blca_featsel_panels.json, blca_pathway4split_panel20.tsv
+BLCA	LASSO-Cox	25	19	0.0	0.0	-0.007	1	0	0.12	Bladder/Urinary Tract	fallback (Xena HiSeqV2 via LUSC)	blca_featsel_panels.json, blca_pathway4split_panel20.tsv
+BLCA	Univariate-Cox	25	22	0.0	0.0	-0.022	1	0	0.16	Bladder/Urinary Tract	fallback (Xena HiSeqV2 via LUSC)	blca_featsel_panels.json, blca_pathway4split_panel20.tsv
+BLCA	Random-Forest	25	22	0.0	0.0	-0.004	7	0	0.36	Bladder/Urinary Tract	fallback (Xena HiSeqV2 via LUSC)	blca_featsel_panels.json, blca_pathway4split_panel20.tsv
+BLCA	RFE	25	21	0.0	0.0	-0.014	0	0	0.04	Bladder/Urinary Tract	fallback (Xena HiSeqV2 via LUSC)	blca_featsel_panels.json, blca_pathway4split_panel20.tsv
+BLCA	FBED	25	20	0.0	0.0	0.01	8	0	0.36	Bladder/Urinary Tract	fallback (Xena HiSeqV2 via LUSC)	blca_featsel_panels.json, blca_pathway4split_panel20.tsv
+BLCA	SES	25	22	0.0	0.0	-0.003	0	0	0.04	Bladder/Urinary Tract	fallback (Xena HiSeqV2 via LUSC)	blca_featsel_panels.json, blca_pathway4split_panel20.tsv
+BLCA	Basal-Squamous	15	15	0.0	0.0	-0.021	1	0	0.133	Bladder/Urinary Tract	fallback (Xena HiSeqV2 via LUSC)	blca_featsel_panels.json, blca_pathway4split_panel20.tsv
+BLCA	Luminal	13	13	0.0	0.0	-0.064	10	2	0.462	Bladder/Urinary Tract	fallback (Xena HiSeqV2 via LUSC)	blca_featsel_panels.json, blca_pathway4split_panel20.tsv
+BLCA	CCP-Proliferation	15	15	0.733	0.733	-1.256	13	0	0.867	Bladder/Urinary Tract	fallback (Xena HiSeqV2 via LUSC)	blca_featsel_panels.json, blca_pathway4split_panel20.tsv
+BLCA	EMT-Stroma	12	12	0.0	0.0	-0.064	11	0	0.833	Bladder/Urinary Tract	fallback (Xena HiSeqV2 via LUSC)	blca_featsel_panels.json, blca_pathway4split_panel20.tsv
+BLCA	Immune-Cytotoxic	10	10	0.0	0.0	-0.004	16	0	0.8	Bladder/Urinary Tract	fallback (Xena HiSeqV2 via LUSC)	blca_featsel_panels.json, blca_pathway4split_panel20.tsv
+BLCA	pathway-4split-20	2	2	0.0	0.0	-0.091	0	0	0.5	Bladder/Urinary Tract	fallback (Xena HiSeqV2 via LUSC)	blca_featsel_panels.json, blca_pathway4split_panel20.tsv
+LAML	ours-LAML-H	21	18	0.056	0.056	-0.009	8	0	0.381	Myeloid	fallback (Xena HiSeqV2 via LUSC)	laml_herold_panels.json, laml_pathway4split_herold_panel20.tsv
+LAML	LASSO-Cox	15	14	0.071	0.071	-0.032	1	0	0.133	Myeloid	fallback (Xena HiSeqV2 via LUSC)	laml_herold_panels.json, laml_pathway4split_herold_panel20.tsv
+LAML	Univariate-Cox	15	14	0.071	0.071	0.001	1	0	0.133	Myeloid	fallback (Xena HiSeqV2 via LUSC)	laml_herold_panels.json, laml_pathway4split_herold_panel20.tsv
+LAML	Random-Forest	15	14	0.071	0.071	-0.069	0	0	0.133	Myeloid	fallback (Xena HiSeqV2 via LUSC)	laml_herold_panels.json, laml_pathway4split_herold_panel20.tsv
+LAML	RFE	15	14	0.071	0.071	-0.035	1	0	0.133	Myeloid	fallback (Xena HiSeqV2 via LUSC)	laml_herold_panels.json, laml_pathway4split_herold_panel20.tsv
+LAML	FBED	15	14	0.0	0.0	0.023	1	0	0.133	Myeloid	fallback (Xena HiSeqV2 via LUSC)	laml_herold_panels.json, laml_pathway4split_herold_panel20.tsv
+LAML	SES	15	14	0.071	0.071	-0.051	2	0	0.2	Myeloid	fallback (Xena HiSeqV2 via LUSC)	laml_herold_panels.json, laml_pathway4split_herold_panel20.tsv
+LAML	LSC17	17	16	0.062	0.062	0.005	1	0	0.118	Myeloid	fallback (Xena HiSeqV2 via LUSC)	laml_herold_panels.json, laml_pathway4split_herold_panel20.tsv
+LAML	LSC6	6	6	0.167	0.167	-0.069	2	0	0.5	Myeloid	fallback (Xena HiSeqV2 via LUSC)	laml_herold_panels.json, laml_pathway4split_herold_panel20.tsv
+LAML	HighRisk-5	5	5	0.0	0.0	0.033	1	1	0.6	Myeloid	fallback (Xena HiSeqV2 via LUSC)	laml_herold_panels.json, laml_pathway4split_herold_panel20.tsv
+LAML	MKI67-only	1	1	0.0	0.0	-0.204	0	0	0.0	Myeloid	fallback (Xena HiSeqV2 via LUSC)	laml_herold_panels.json, laml_pathway4split_herold_panel20.tsv
+LAML	pathway-4split-20	3	3	0.333	0.333	-0.283	1	0	0.667	Myeloid	fallback (Xena HiSeqV2 via LUSC)	laml_herold_panels.json, laml_pathway4split_herold_panel20.tsv
+MESO	BIRC5+CEP55	2	2	0.5	0.5	-1.083	0	0	0.5	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	BIRC5+CEP55+OXTR	3	3	0.333	0.333	-0.706	0	0	0.333	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	LASSO-Cox	10	10	0.0	0.0	0.03	0	0	0.1	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	Univariate-Cox	10	10	0.0	0.0	0.024	0	0	0.1	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	Random-Forest	10	9	0.0	0.0	-0.001	0	0	0.0	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	RFE	10	10	0.0	0.0	0.018	0	0	0.0	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	FBED	10	10	0.0	0.0	0.017	1	0	0.3	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	SES	10	10	0.0	0.0	0.027	1	0	0.2	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	FrontOnc3	3	3	0.667	0.667	-0.638	0	0	0.333	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	Chen5	5	5	0.2	0.4	-0.698	0	0	0.2	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	iScience6	6	6	0.0	0.0	-0.128	11	0	0.833	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	Frontiers6	6	6	0.167	0.167	-0.163	5	0	0.667	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	Karger10	10	10	0.6	0.6	-0.999	9	0	0.5	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	Immune5	5	5	0.2	0.2	-0.398	1	0	0.8	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	ours-27	27	17	0.0	0.0	0.004	1	0	0.111	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	pathway-4split-10	10	10	0.3	0.3	-0.331	0	0	0.2	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+MESO	pathway-4split-20	20	20	0.15	0.15	-0.172	7	0	0.4	Pleura	fallback (Xena HiSeqV2 via LUSC)	merged_birc5_panels.json, final_panel.tsv, meso_pathway4split_panel10.tsv, meso_pathway4split_panel20.tsv
+LIHC	ours-12	12	11	0.091	0.091	-0.173	1	0	0.25	Liver	own (blca_log2tpm.tsv)	lihc_featsel_panels.json, lihc_pathway4split_panel10.tsv, lihc_pathway4split_panel20.tsv
+LIHC	LASSO-Cox-12	12	10	0.1	0.1	-0.217	1	0	0.333	Liver	own (blca_log2tpm.tsv)	lihc_featsel_panels.json, lihc_pathway4split_panel10.tsv, lihc_pathway4split_panel20.tsv
+LIHC	Univariate-Cox-12	12	11	0.182	0.182	-0.476	2	0	0.417	Liver	own (blca_log2tpm.tsv)	lihc_featsel_panels.json, lihc_pathway4split_panel10.tsv, lihc_pathway4split_panel20.tsv
+LIHC	Random-Forest-12	12	10	0.0	0.0	-0.007	2	0	0.333	Liver	own (blca_log2tpm.tsv)	lihc_featsel_panels.json, lihc_pathway4split_panel10.tsv, lihc_pathway4split_panel20.tsv
+LIHC	RFE-12	12	11	0.182	0.182	-0.444	5	0	0.5	Liver	own (blca_log2tpm.tsv)	lihc_featsel_panels.json, lihc_pathway4split_panel10.tsv, lihc_pathway4split_panel20.tsv
+LIHC	FBED-12	12	9	0.0	0.0	0.005	1	0	0.333	Liver	own (blca_log2tpm.tsv)	lihc_featsel_panels.json, lihc_pathway4split_panel10.tsv, lihc_pathway4split_panel20.tsv
+LIHC	SES-12	12	10	0.1	0.1	-0.218	0	0	0.167	Liver	own (blca_log2tpm.tsv)	lihc_featsel_panels.json, lihc_pathway4split_panel10.tsv, lihc_pathway4split_panel20.tsv
+LIHC	Hoshida-186	186	184	0.12	0.125	-0.191	143	0	0.661	Liver	own (blca_log2tpm.tsv)	lihc_featsel_panels.json, lihc_pathway4split_panel10.tsv, lihc_pathway4split_panel20.tsv
+LIHC	Nault-5	5	5	0.2	0.2	-0.833	0	0	0.0	Liver	own (blca_log2tpm.tsv)	lihc_featsel_panels.json, lihc_pathway4split_panel10.tsv, lihc_pathway4split_panel20.tsv
+LIHC	Liang-Ferr-10	10	10	0.3	0.3	-0.487	7	0	0.8	Liver	own (blca_log2tpm.tsv)	lihc_featsel_panels.json, lihc_pathway4split_panel10.tsv, lihc_pathway4split_panel20.tsv
+LIHC	Zhu-Metab-10	10	10	0.3	0.3	-0.672	7	0	0.9	Liver	own (blca_log2tpm.tsv)	lihc_featsel_panels.json, lihc_pathway4split_panel10.tsv, lihc_pathway4split_panel20.tsv
+LIHC	Wu-Metab-6	6	6	0.333	0.333	-0.668	4	0	0.833	Liver	own (blca_log2tpm.tsv)	lihc_featsel_panels.json, lihc_pathway4split_panel10.tsv, lihc_pathway4split_panel20.tsv
+LIHC	Xie-m6A-4	4	4	0.25	0.25	-0.442	0	0	0.0	Liver	own (blca_log2tpm.tsv)	lihc_featsel_panels.json, lihc_pathway4split_panel10.tsv, lihc_pathway4split_panel20.tsv
+LIHC	pathway-4split-10	10	10	0.5	0.5	-1.101	6	0	0.5	Liver	own (blca_log2tpm.tsv)	lihc_featsel_panels.json, lihc_pathway4split_panel10.tsv, lihc_pathway4split_panel20.tsv
+LIHC	pathway-4split-20	13	13	0.615	0.615	-1.244	9	0	0.615	Liver	own (blca_log2tpm.tsv)	lihc_featsel_panels.json, lihc_pathway4split_panel10.tsv, lihc_pathway4split_panel20.tsv
+PAAD	ours	6	5	0.0	0.0	0.016	0	0	0.5	Pancreas	own (blca_log2tpm.tsv)	paad_featsel_panels.json, paad_pathway4split_panel10.tsv, paad_pathway4split_panel20.tsv
+PAAD	LASSO-Cox-12	6	4	0.0	0.0	-0.08	0	0	0.167	Pancreas	own (blca_log2tpm.tsv)	paad_featsel_panels.json, paad_pathway4split_panel10.tsv, paad_pathway4split_panel20.tsv
+PAAD	Univariate-Cox-12	6	3	0.0	0.0	0.009	0	0	0.0	Pancreas	own (blca_log2tpm.tsv)	paad_featsel_panels.json, paad_pathway4split_panel10.tsv, paad_pathway4split_panel20.tsv
+PAAD	Random-Forest-12	6	5	0.0	0.0	0.004	2	0	0.5	Pancreas	own (blca_log2tpm.tsv)	paad_featsel_panels.json, paad_pathway4split_panel10.tsv, paad_pathway4split_panel20.tsv
+PAAD	RFE-12	6	6	0.0	0.0	-0.035	0	0	0.5	Pancreas	own (blca_log2tpm.tsv)	paad_featsel_panels.json, paad_pathway4split_panel10.tsv, paad_pathway4split_panel20.tsv
+PAAD	FBED-12	6	6	0.0	0.0	0.001	0	0	0.0	Pancreas	own (blca_log2tpm.tsv)	paad_featsel_panels.json, paad_pathway4split_panel10.tsv, paad_pathway4split_panel20.tsv
+PAAD	SES-12	6	4	0.0	0.0	0.015	0	0	0.0	Pancreas	own (blca_log2tpm.tsv)	paad_featsel_panels.json, paad_pathway4split_panel10.tsv, paad_pathway4split_panel20.tsv
+PAAD	pathway-4split-10	5	5	0.4	0.4	-0.666	0	0	0.2	Pancreas	own (blca_log2tpm.tsv)	paad_featsel_panels.json, paad_pathway4split_panel10.tsv, paad_pathway4split_panel20.tsv
+PAAD	pathway-4split-20	5	5	0.4	0.4	-0.666	0	0	0.2	Pancreas	own (blca_log2tpm.tsv)	paad_featsel_panels.json, paad_pathway4split_panel10.tsv, paad_pathway4split_panel20.tsv
+LGG	ours-20	20	17	0.059	0.059	-0.113	5	0	0.3	CNS/Brain	own (blca_log2tpm.tsv)	lgg_featsel_panels.json, lgg_pathway4split_panel10.tsv, lgg_pathway4split_panel20.tsv
+LGG	LASSO-Cox	20	16	0.0	0.0	0.01	1	0	0.15	CNS/Brain	own (blca_log2tpm.tsv)	lgg_featsel_panels.json, lgg_pathway4split_panel10.tsv, lgg_pathway4split_panel20.tsv
+LGG	Univariate-Cox	20	18	0.0	0.0	-0.017	1	0	0.15	CNS/Brain	own (blca_log2tpm.tsv)	lgg_featsel_panels.json, lgg_pathway4split_panel10.tsv, lgg_pathway4split_panel20.tsv
+LGG	Random-Forest	20	18	0.0	0.0	0.012	3	0	0.3	CNS/Brain	own (blca_log2tpm.tsv)	lgg_featsel_panels.json, lgg_pathway4split_panel10.tsv, lgg_pathway4split_panel20.tsv
+LGG	RFE	20	19	0.0	0.0	-0.015	2	0	0.2	CNS/Brain	own (blca_log2tpm.tsv)	lgg_featsel_panels.json, lgg_pathway4split_panel10.tsv, lgg_pathway4split_panel20.tsv
+LGG	FBED	20	15	0.0	0.0	0.008	1	0	0.2	CNS/Brain	own (blca_log2tpm.tsv)	lgg_featsel_panels.json, lgg_pathway4split_panel10.tsv, lgg_pathway4split_panel20.tsv
+LGG	SES	20	18	0.0	0.0	-0.006	2	0	0.2	CNS/Brain	own (blca_log2tpm.tsv)	lgg_featsel_panels.json, lgg_pathway4split_panel10.tsv, lgg_pathway4split_panel20.tsv
+LGG	IRSS-6	6	6	0.0	0.0	-0.025	6	0	0.667	CNS/Brain	own (blca_log2tpm.tsv)	lgg_featsel_panels.json, lgg_pathway4split_panel10.tsv, lgg_pathway4split_panel20.tsv
+LGG	LGG-4	4	4	0.0	0.0	-0.007	2	0	0.75	CNS/Brain	own (blca_log2tpm.tsv)	lgg_featsel_panels.json, lgg_pathway4split_panel10.tsv, lgg_pathway4split_panel20.tsv
+LGG	MKI67-only	1	1	0.0	0.0	-0.204	0	0	0.0	CNS/Brain	own (blca_log2tpm.tsv)	lgg_featsel_panels.json, lgg_pathway4split_panel10.tsv, lgg_pathway4split_panel20.tsv
+LGG	pathway-4split-10	10	10	0.1	0.1	-0.262	0	0	0.2	CNS/Brain	own (blca_log2tpm.tsv)	lgg_featsel_panels.json, lgg_pathway4split_panel10.tsv, lgg_pathway4split_panel20.tsv
+LGG	pathway-4split-20	20	19	0.105	0.053	-0.177	4	0	0.45	CNS/Brain	own (blca_log2tpm.tsv)	lgg_featsel_panels.json, lgg_pathway4split_panel10.tsv, lgg_pathway4split_panel20.tsv
+CESC	ours-25	25	19	0.0	0.0	-0.016	2	0	0.12	Cervix	own (blca_log2tpm.tsv)	cesc_panels.json, cesc_pathway4split_panel20.tsv
+CESC	Glycolysis-Cai6	6	6	0.167	0.167	-0.303	5	0	0.5	Cervix	own (blca_log2tpm.tsv)	cesc_panels.json, cesc_pathway4split_panel20.tsv
+CESC	Ferroptosis-Qin4	4	4	0.0	0.0	-0.028	0	0	0.25	Cervix	own (blca_log2tpm.tsv)	cesc_panels.json, cesc_pathway4split_panel20.tsv
+CESC	Cuproptosis-Lei7	7	7	0.0	0.0	-0.149	5	0	0.714	Cervix	own (blca_log2tpm.tsv)	cesc_panels.json, cesc_pathway4split_panel20.tsv
+CESC	Immune7-Dai	7	7	0.0	0.0	0.012	2	0	0.429	Cervix	own (blca_log2tpm.tsv)	cesc_panels.json, cesc_pathway4split_panel20.tsv
+CESC	Inflammatory5-Wu	5	5	0.0	0.0	-0.123	1	0	0.4	Cervix	own (blca_log2tpm.tsv)	cesc_panels.json, cesc_pathway4split_panel20.tsv
+CESC	Immune3-Zuo	3	3	0.0	0.0	-0.045	8	0	1.0	Cervix	own (blca_log2tpm.tsv)	cesc_panels.json, cesc_pathway4split_panel20.tsv
+CESC	Ayers-IFNg-10	10	10	0.0	0.0	0.02	19	0	0.8	Cervix	own (blca_log2tpm.tsv)	cesc_panels.json, cesc_pathway4split_panel20.tsv
+CESC	pathway-4split-20	5	4	0.0	0.0	-0.055	0	0	0.2	Cervix	own (blca_log2tpm.tsv)	cesc_panels.json, cesc_pathway4split_panel20.tsv
+DLBC	ours-DLBC	16	14	0.0	0.0	0.011	2	0	0.25	Lymphoid	fallback (Xena HiSeqV2 via LUSC)	dlbc_panels.json, dlbc_pathway4split_panel10.tsv, dlbc_pathway4split_panel20.tsv
+DLBC	LASSO-Cox	15	13	0.0	0.0	0.004	3	0	0.2	Lymphoid	fallback (Xena HiSeqV2 via LUSC)	dlbc_panels.json, dlbc_pathway4split_panel10.tsv, dlbc_pathway4split_panel20.tsv
+DLBC	Univariate-Cox	15	13	0.0	0.0	0.035	3	0	0.267	Lymphoid	fallback (Xena HiSeqV2 via LUSC)	dlbc_panels.json, dlbc_pathway4split_panel10.tsv, dlbc_pathway4split_panel20.tsv
+DLBC	Random-Forest	15	12	0.0	0.0	0.004	0	0	0.067	Lymphoid	fallback (Xena HiSeqV2 via LUSC)	dlbc_panels.json, dlbc_pathway4split_panel10.tsv, dlbc_pathway4split_panel20.tsv
+DLBC	RFE	15	13	0.0	0.0	0.029	3	0	0.267	Lymphoid	fallback (Xena HiSeqV2 via LUSC)	dlbc_panels.json, dlbc_pathway4split_panel10.tsv, dlbc_pathway4split_panel20.tsv
+DLBC	FBED	15	13	0.0	0.0	-0.065	3	0	0.2	Lymphoid	fallback (Xena HiSeqV2 via LUSC)	dlbc_panels.json, dlbc_pathway4split_panel10.tsv, dlbc_pathway4split_panel20.tsv
+DLBC	SES	15	13	0.0	0.0	0.013	4	0	0.2	Lymphoid	fallback (Xena HiSeqV2 via LUSC)	dlbc_panels.json, dlbc_pathway4split_panel10.tsv, dlbc_pathway4split_panel20.tsv
+DLBC	Lossos-6	6	6	0.0	0.0	-0.05	13	2	1.0	Lymphoid	fallback (Xena HiSeqV2 via LUSC)	dlbc_panels.json, dlbc_pathway4split_panel10.tsv, dlbc_pathway4split_panel20.tsv
+DLBC	Hans-3	3	3	0.0	0.333	-0.08	0	1	0.333	Lymphoid	fallback (Xena HiSeqV2 via LUSC)	dlbc_panels.json, dlbc_pathway4split_panel10.tsv, dlbc_pathway4split_panel20.tsv
+DLBC	Lymph2Cx-COO	15	15	0.0	0.067	0.002	0	0	0.2	Lymphoid	fallback (Xena HiSeqV2 via LUSC)	dlbc_panels.json, dlbc_pathway4split_panel10.tsv, dlbc_pathway4split_panel20.tsv
+DLBC	MYC-BCL2	2	2	0.5	0.5	-0.89	6	2	1.0	Lymphoid	fallback (Xena HiSeqV2 via LUSC)	dlbc_panels.json, dlbc_pathway4split_panel10.tsv, dlbc_pathway4split_panel20.tsv
+DLBC	MKI67-only	1	1	0.0	0.0	-0.204	0	0	0.0	Lymphoid	fallback (Xena HiSeqV2 via LUSC)	dlbc_panels.json, dlbc_pathway4split_panel10.tsv, dlbc_pathway4split_panel20.tsv
+DLBC	pathway-4split-10	10	10	0.2	0.2	-0.348	4	0	0.6	Lymphoid	fallback (Xena HiSeqV2 via LUSC)	dlbc_panels.json, dlbc_pathway4split_panel10.tsv, dlbc_pathway4split_panel20.tsv
+DLBC	pathway-4split-20	15	15	0.133	0.133	-0.269	11	0	0.533	Lymphoid	fallback (Xena HiSeqV2 via LUSC)	dlbc_panels.json, dlbc_pathway4split_panel10.tsv, dlbc_pathway4split_panel20.tsv
+KIRC	ours-KIRC	26	24	0.0	0.0	-0.012	2	0	0.154	Kidney	fallback (Xena HiSeqV2 via LUSC)	kirc_featsel_panels.json, kirc_pathway4split_panel10.tsv, kirc_pathway4split_panel20.tsv
+KIRC	ours-deployed25	25	17	0.0	0.0	-0.011	5	0	0.24	Kidney	fallback (Xena HiSeqV2 via LUSC)	kirc_featsel_panels.json, kirc_pathway4split_panel10.tsv, kirc_pathway4split_panel20.tsv
+KIRC	LASSO-Cox	25	24	0.0	0.0	-0.061	2	0	0.12	Kidney	fallback (Xena HiSeqV2 via LUSC)	kirc_featsel_panels.json, kirc_pathway4split_panel10.tsv, kirc_pathway4split_panel20.tsv
+KIRC	Univariate-Cox	25	20	0.0	0.0	-0.027	2	0	0.28	Kidney	fallback (Xena HiSeqV2 via LUSC)	kirc_featsel_panels.json, kirc_pathway4split_panel10.tsv, kirc_pathway4split_panel20.tsv
+KIRC	Random-Forest	25	21	0.0	0.0	-0.035	0	0	0.08	Kidney	fallback (Xena HiSeqV2 via LUSC)	kirc_featsel_panels.json, kirc_pathway4split_panel10.tsv, kirc_pathway4split_panel20.tsv
+KIRC	RFE	25	20	0.0	0.0	-0.017	1	0	0.16	Kidney	fallback (Xena HiSeqV2 via LUSC)	kirc_featsel_panels.json, kirc_pathway4split_panel10.tsv, kirc_pathway4split_panel20.tsv
+KIRC	FBED	25	22	0.0	0.0	0.006	0	0	0.04	Kidney	fallback (Xena HiSeqV2 via LUSC)	kirc_featsel_panels.json, kirc_pathway4split_panel10.tsv, kirc_pathway4split_panel20.tsv
+KIRC	SES	25	22	0.0	0.0	-0.017	1	0	0.2	Kidney	fallback (Xena HiSeqV2 via LUSC)	kirc_featsel_panels.json, kirc_pathway4split_panel10.tsv, kirc_pathway4split_panel20.tsv
+KIRC	ClearCode34	34	31	0.0	0.0	0.006	9	0	0.324	Kidney	fallback (Xena HiSeqV2 via LUSC)	kirc_featsel_panels.json, kirc_pathway4split_panel10.tsv, kirc_pathway4split_panel20.tsv
+KIRC	Oncotype-RCC	11	11	0.0	0.0	-0.011	22	0	0.727	Kidney	fallback (Xena HiSeqV2 via LUSC)	kirc_featsel_panels.json, kirc_pathway4split_panel10.tsv, kirc_pathway4split_panel20.tsv
+KIRC	Ferroptosis-11	11	11	0.091	0.182	-0.264	5	0	0.636	Kidney	fallback (Xena HiSeqV2 via LUSC)	kirc_featsel_panels.json, kirc_pathway4split_panel10.tsv, kirc_pathway4split_panel20.tsv
+KIRC	Ferroptosis-5	5	5	0.4	0.6	-0.667	1	0	0.4	Kidney	fallback (Xena HiSeqV2 via LUSC)	kirc_featsel_panels.json, kirc_pathway4split_panel10.tsv, kirc_pathway4split_panel20.tsv
+KIRC	m6A-3	3	3	0.667	0.667	-0.517	0	0	0.0	Kidney	fallback (Xena HiSeqV2 via LUSC)	kirc_featsel_panels.json, kirc_pathway4split_panel10.tsv, kirc_pathway4split_panel20.tsv
+KIRC	pathway-4split-10	10	10	0.1	0.1	-0.287	0	0	0.1	Kidney	fallback (Xena HiSeqV2 via LUSC)	kirc_featsel_panels.json, kirc_pathway4split_panel10.tsv, kirc_pathway4split_panel20.tsv
+KIRC	pathway-4split-20	20	20	0.1	0.15	-0.276	7	0	0.45	Kidney	fallback (Xena HiSeqV2 via LUSC)	kirc_featsel_panels.json, kirc_pathway4split_panel10.tsv, kirc_pathway4split_panel20.tsv
+SKCM	ours-25 (MS panel)	25	20	0.0	0.0	-0.012	8	0	0.32	Skin	own (blca_log2tpm.tsv)	skcm_panels.json, skcm_pathway4split_panel20.tsv
+SKCM	ours-24 (re-derived)	24	21	0.0	0.0	-0.001	17	0	0.417	Skin	own (blca_log2tpm.tsv)	skcm_panels.json, skcm_pathway4split_panel20.tsv
+SKCM	DecisionDx-31GEP	27	27	0.037	0.0	-0.064	2	0	0.259	Skin	own (blca_log2tpm.tsv)	skcm_panels.json, skcm_pathway4split_panel20.tsv
+SKCM	TIS-18	18	18	0.0	0.0	0.005	21	0	0.722	Skin	own (blca_log2tpm.tsv)	skcm_panels.json, skcm_pathway4split_panel20.tsv
+SKCM	Ayers-IFNg-10	10	10	0.0	0.0	0.02	19	0	0.8	Skin	own (blca_log2tpm.tsv)	skcm_panels.json, skcm_pathway4split_panel20.tsv
+SKCM	Ferr-Ping-10	10	9	0.0	0.0	-0.082	4	0	0.4	Skin	own (blca_log2tpm.tsv)	skcm_panels.json, skcm_pathway4split_panel20.tsv
+SKCM	Ferr-Xu-8	8	8	0.0	0.0	-0.078	3	0	0.875	Skin	own (blca_log2tpm.tsv)	skcm_panels.json, skcm_pathway4split_panel20.tsv
+SKCM	Immune-Wang-5	5	4	0.0	0.0	0.053	1	0	0.4	Skin	own (blca_log2tpm.tsv)	skcm_panels.json, skcm_pathway4split_panel20.tsv
+SKCM	pathway-4split-20	13	13	0.0	0.0	-0.011	9	0	0.538	Skin	own (blca_log2tpm.tsv)	skcm_panels.json, skcm_pathway4split_panel20.tsv
+BRCA	PAM50	49	48	0.292	0.312	-0.435	50	3	0.592	Breast	own (blca_log2tpm.tsv)	brca_gold_panels.json, final_panel.tsv
+BRCA	Oncotype-16	16	16	0.188	0.25	-0.303	22	2	0.812	Breast	own (blca_log2tpm.tsv)	brca_gold_panels.json, final_panel.tsv
+BRCA	CCP/Prolaris-31	31	31	0.581	0.581	-0.952	13	0	0.419	Breast	own (blca_log2tpm.tsv)	brca_gold_panels.json, final_panel.tsv
+BRCA	EndoPredict-8	8	8	0.375	0.375	-0.449	1	0	0.25	Breast	own (blca_log2tpm.tsv)	brca_gold_panels.json, final_panel.tsv
+BRCA	Mammostrat-5	5	5	0.0	0.0	0.032	1	1	0.4	Breast	own (blca_log2tpm.tsv)	brca_gold_panels.json, final_panel.tsv
+BRCA	MammaPrint-70	61	46	0.174	0.174	-0.249	26	0	0.295	Breast	own (blca_log2tpm.tsv)	brca_gold_panels.json, final_panel.tsv
+BRCA	MKI67-only	1	1	0.0	0.0	-0.204	0	0	0.0	Breast	own (blca_log2tpm.tsv)	brca_gold_panels.json, final_panel.tsv
+BRCA	ours-20	20	15	0.0	0.0	-0.017	1	0	0.15	Breast	own (blca_log2tpm.tsv)	brca_gold_panels.json, final_panel.tsv
+TARGET_ALL	ours-BALL-27	27	23	0.087	0.087	-0.17	10	1	0.444	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+TARGET_ALL	LASSO-Cox-20	20	18	0.111	0.111	-0.197	4	1	0.3	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+TARGET_ALL	Univariate-Cox-20	20	19	0.053	0.105	-0.115	21	2	0.55	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+TARGET_ALL	Random-Forest-20	20	15	0.067	0.067	-0.107	1	1	0.15	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+TARGET_ALL	RFE-20	20	20	0.05	0.1	-0.109	15	1	0.4	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+TARGET_ALL	FBED-20	20	19	0.263	0.263	-0.378	3	0	0.25	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+TARGET_ALL	SES-20	20	17	0.0	0.0	-0.011	2	1	0.15	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+TARGET_ALL	Kang-2010-RFS	29	27	0.037	0.037	-0.066	3	0	0.207	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+TARGET_ALL	Kang-2010-MRD	16	13	0.0	0.154	-0.027	0	0	0.0	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+TARGET_ALL	Flotho-2007-prolif	13	10	0.5	0.5	-0.902	5	0	0.462	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+TARGET_ALL	Ph-like-15 (LDA)	15	12	0.0	0.0	0.027	2	1	0.2	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+TARGET_ALL	Ph-like-8 (LDA)	8	5	0.0	0.0	0.031	1	1	0.25	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+TARGET_ALL	CRLF2-only	1	0				0	1	1.0	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+TARGET_ALL	MKI67-only	1	1	0.0	0.0	-0.204	0	0	0.0	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+TARGET_ALL	pathway-4split-10	10	10	0.1	0.1	-0.15	7	0	0.5	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+TARGET_ALL	pathway-4split-20	20	20	0.05	0.05	-0.104	16	0	0.65	Lymphoid	own (tall_log2tpm.tsv)	target_all_panels.json, tall_pathway4split_panel10.tsv, tall_pathway4split_panel20.tsv
+GBM	ours-17	17	16	0.0	0.0	0.013	2	1	0.294	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	Colman9	9	9	0.0	0.0	0.029	0	0	0.111	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	PPIC-EMP3-CHI3L1	3	3	0.0	0.0	0.035	0	0	0.333	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	LASSO-Cox	20	19	0.0	0.053	0.009	0	0	0.1	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	Univariate-Cox	20	19	0.0	0.0	0.005	1	0	0.25	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	Random-Forest	20	18	0.0	0.0	0.04	4	0	0.2	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	RFE	20	19	0.0	0.0	0.029	0	0	0.15	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	FBED	20	19	0.0	0.053	-0.008	4	0	0.2	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	SES	20	18	0.0	0.0	0.013	0	0	0.1	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+GBM	pathway-4split-20	20	20	0.0	0.0	-0.039	28	0	0.75	CNS/Brain	own (blca_log2tpm.tsv)	gbm_panels.json, gbm_pathway4split_panel20.tsv
+OV	ours-34	34	23	0.0	0.0	-0.023	0	0	0.029	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	Stem7	7	7	0.143	0.143	-0.326	2	0	0.571	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	LASSO-Cox	20	16	0.0	0.0	-0.011	0	0	0.15	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	Univariate-Cox	20	18	0.0	0.0	0.01	6	0	0.35	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	Random-Forest	20	18	0.0	0.0	-0.003	1	0	0.2	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	RFE	20	19	0.0	0.0	-0.029	2	0	0.25	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	FBED	20	17	0.0	0.0	0.007	0	0	0.1	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	SES	20	19	0.0	0.0	-0.006	3	0	0.3	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	pathway-4split-20	20	20	0.1	0.1	-0.11	14	0	0.65	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+STAD	ours-12	12	12	0.0	0.0	0.022	0	0	0.0	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	Consensus9	9	8	0.0	0.0	-0.028	0	0	0.222	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	Robust13	13	13	0.0	0.0	-0.029	0	0	0.0	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	Immune6	6	6	0.167	0.167	-0.192	1	0	0.5	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	LASSO-Cox	20	16	0.0	0.0	0.028	3	0	0.3	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	Univariate-Cox	20	19	0.0	0.0	0.042	0	0	0.1	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	Random-Forest	20	13	0.0	0.0	0.004	2	0	0.3	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	RFE	20	19	0.0	0.0	0.033	1	0	0.15	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	FBED	20	18	0.0	0.0	0.026	0	0	0.15	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	SES	20	17	0.0	0.0	0.032	0	0	0.1	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	pathway-4split-20	5	5	0.0	0.0	-0.091	1	0	0.6	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+UVM	ours-17	17	12	0.0	0.0	-0.052	1	0	0.176	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	DecisionDx-UM-12	12	12	0.0	0.0	-0.017	1	0	0.167	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	PRAME-only	1	1	0.0	0.0	-0.053	0	0	0.0	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	LASSO-Cox	17	15	0.0	0.0	-0.033	2	0	0.294	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	Univariate-Cox	17	12	0.0	0.0	-0.04	1	0	0.176	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	Random-Forest	17	12	0.0	0.0	-0.016	0	0	0.0	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	RFE	17	15	0.0	0.0	-0.02	2	0	0.294	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	FBED	17	14	0.0	0.0	-0.018	0	0	0.0	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	SES	17	15	0.0	0.0	0.005	1	0	0.176	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	pathway-4split-20	2	2	0.0	0.0	-0.031	0	0	0.5	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv

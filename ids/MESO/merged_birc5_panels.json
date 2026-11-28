@@ -1,0 +1,130 @@
+{
+ "BIRC5+CEP55": [
+  "BIRC5",
+  "CEP55"
+ ],
+ "BIRC5+CEP55+OXTR": [
+  "BIRC5",
+  "CEP55",
+  "OXTR"
+ ],
+ "LASSO-Cox": [
+  "HLF",
+  "COL28A1",
+  "KIRREL3",
+  "SSTR3",
+  "CDH10",
+  "ILDR2",
+  "GLIS3",
+  "WT1",
+  "KRT14",
+  "CACHD1"
+ ],
+ "Univariate-Cox": [
+  "HLF",
+  "KIRREL3",
+  "COL28A1",
+  "CPXM2",
+  "WT1",
+  "CDH10",
+  "KRT14",
+  "CACHD1",
+  "BCAT1",
+  "ILDR2"
+ ],
+ "Random-Forest": [
+  "COL28A1",
+  "MIXL1",
+  "MASP1",
+  "S1PR5",
+  "KLF17",
+  "LINC00839",
+  "MYOCD",
+  "TRPM3",
+  "MYOC",
+  "AHNAK2"
+ ],
+ "RFE": [
+  "HLF",
+  "COL28A1",
+  "ILDR2",
+  "KIRREL3",
+  "CACHD1",
+  "CPXM2",
+  "KSR2",
+  "SSTR3",
+  "ARHGAP44",
+  "ZSWIM5"
+ ],
+ "FBED": [
+  "HLF",
+  "SSTR3",
+  "SMIM6",
+  "CDH10",
+  "SCG2",
+  "WT1",
+  "IGFL1",
+  "SP9",
+  "S1PR5",
+  "SCRG1"
+ ],
+ "SES": [
+  "HLF",
+  "COL28A1",
+  "ILDR2",
+  "KIRREL3",
+  "CACHD1",
+  "CPXM2",
+  "KSR2",
+  "SSTR3",
+  "SLC1A6",
+  "KCNK5"
+ ],
+ "FrontOnc3": [
+  "LSM6",
+  "GZMB",
+  "HJURP"
+ ],
+ "Chen5": [
+  "CDH2",
+  "CKS2",
+  "KIF11",
+  "KIF18B",
+  "LOX"
+ ],
+ "iScience6": [
+  "IRF9",
+  "USP18",
+  "COL4A1",
+  "ITGA5",
+  "FN1",
+  "ITGB1"
+ ],
+ "Frontiers6": [
+  "COL5A1",
+  "ALDH2",
+  "KIF20A",
+  "ADH1B",
+  "SDC1",
+  "VCAN"
+ ],
+ "Karger10": [
+  "CDC20",
+  "CDK1",
+  "UBE2C",
+  "TOP2A",
+  "CCNB2",
+  "NUSAP1",
+  "KIF20A",
+  "AURKA",
+  "CEP55",
+  "ASPM"
+ ],
+ "Immune5": [
+  "INHBA",
+  "CAT",
+  "SORT1",
+  "TNFSF13B",
+  "BIRC5"
+ ]
+}

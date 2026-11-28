@@ -1,0 +1,10 @@
+panel	kind	n	n_enriched	min_q	n_cancer_pathway_genes	n_drivers	drivers	biological_support
+Ferr-Xu-8	published	8	3	0.0	1	0		0.875
+Ayers-IFNg-10	published	10	19	0.0	4	0		0.8
+TIS-18	published	18	21	0.0	5	0		0.722
+pathway-4split-20	pathway-4split	13	9	0.0001	3	1	B2M	0.538
+ours-24 (re-derived)	deployed(rebuilt)	24	17	0.0001	5	0		0.417
+Immune-Wang-5	published	5	1	0.0002	0	0		0.4
+Ferr-Ping-10	published	10	4	0.0003	2	0		0.4
+ours-25 (MS panel)	deployed(MS)	25	8	0.0017	3	0		0.32
+DecisionDx-31GEP	published	27	2	0.0017	2	0		0.259

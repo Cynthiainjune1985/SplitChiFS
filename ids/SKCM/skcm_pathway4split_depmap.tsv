@@ -1,0 +1,10 @@
+panel	kind	n	mapped	mean_effect_pan	frac_dep_pan	mean_effect_skin	frac_dep_skin
+DecisionDx-31GEP	published	27	27	-0.064	0.037	-0.062	0.0
+ours-25 (MS panel)	deployed(MS)	25	20	-0.012	0.0	-0.015	0.0
+ours-24 (re-derived)	deployed(rebuilt)	24	21	-0.001	0.0	0.0	0.0
+TIS-18	published	18	18	0.005	0.0	0.006	0.0
+Ayers-IFNg-10	published	10	10	0.02	0.0	0.017	0.0
+Ferr-Ping-10	published	10	9	-0.082	0.0	-0.084	0.0
+Ferr-Xu-8	published	8	8	-0.078	0.0	-0.086	0.0
+Immune-Wang-5	published	5	4	0.053	0.0	0.059	0.0
+pathway-4split-20	pathway-4split	13	13	-0.011	0.0	-0.004	0.0

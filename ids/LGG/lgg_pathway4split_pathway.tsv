@@ -1,0 +1,12 @@
+panel	kind	n	n_enriched	min_q	n_cancer_pathway_genes	n_drivers	drivers	biological_support
+LGG-4	published	4	2	0.0	2	0		0.75
+IRSS-6	published	6	6	0.0	4	0		0.667
+pathway-4split-20	pathway-4split	20	4	0.0	2	0		0.45
+Random-Forest	FS-method	20	3	0.0014	3	0		0.3
+ours-20	deployed	20	5	0.0017	2	0		0.3
+SES	FS-method	20	2	0.002	3	0		0.2
+RFE	FS-method	20	2	0.002	3	0		0.2
+FBED	FS-method	20	1	0.0067	2	0		0.2
+LASSO-Cox	FS-method	20	1	0.0006	1	0		0.15
+Univariate-Cox	FS-method	20	1	0.0043	1	0		0.15
+MKI67-only	published	1	0		0	0		0.0

@@ -1,0 +1,11 @@
+panel	n_genes	n_enriched	min_q	n_cancer_pathway_genes	drivers	biological_support	top_pathways
+LGG-4	4	2	0.0	2		0.75	hsa04512_ECM-receptor_interaction;hsa05205_Proteoglycans_in_cancer
+IRSS-6	6	6	0.0	4		0.667	hsa05200_Pathways_in_cancer;hsa04020_Calcium_signaling_pathway;hsa04015_Rap1_signaling_pathway;hsa05163_Human_cytomegalovirus_infection
+Random-Forest	20	3	0.0014	3		0.3	hsa04350_TGF-beta_signaling_pathway;hsa04060_Cytokine-cytokine_receptor_interaction;hsa04080_Neuroactive_ligand-receptor_interaction
+ours-20	20	5	0.0017	2		0.3	hsa04727_GABAergic_synapse;hsa04726_Serotonergic_synapse;hsa04723_Retrograde_endocannabinoid_signaling;hsa04810_Regulation_of_actin_cytoskeleton
+SES	20	2	0.002	3		0.2	hsa04371_Apelin_signaling_pathway;hsa04810_Regulation_of_actin_cytoskeleton
+RFE	20	2	0.002	3		0.2	hsa04371_Apelin_signaling_pathway;hsa04810_Regulation_of_actin_cytoskeleton
+FBED	20	1	0.0067	2		0.2	hsa04080_Neuroactive_ligand-receptor_interaction
+LASSO-Cox	20	1	0.0006	1		0.15	hsa04974_Protein_digestion_and_absorption
+Univariate-Cox	20	1	0.0043	1		0.15	hsa04060_Cytokine-cytokine_receptor_interaction
+MKI67-only	1	0		0		0.0	

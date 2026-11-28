@@ -1,0 +1,10 @@
+panel	kind	n	mapped	frac_dep_pan	frac_dep_skin	n_enriched	min_q	biological_support	meanC_ext	UNSEEN	GSE65904	GSE54467	GSE19234
+Ayers-IFNg-10	published	10	10	0.0	0.0	19	0.0	0.8	0.635	0.649	0.614	0.658	0.633
+TIS-18	published	18	18	0.0	0.0	21	0.0	0.722	0.619	0.668	0.619	0.62	0.618
+Ferr-Ping-10	published	10	9	0.0	0.0	4	0.0003	0.4	0.618	0.654	0.603	0.671	0.579
+Immune-Wang-5	published	5	4	0.0	0.0	1	0.0002	0.4	0.611	0.662	0.605	0.616	0.611
+DecisionDx-31GEP	published	27	27	0.037	0.0	2	0.0017	0.259	0.602	0.626	0.597	0.622	0.588
+ours-25 (MS panel)	deployed(MS)	25	20	0.0	0.0	8	0.0017	0.32	0.6	0.651	0.65	0.574	0.576
+Ferr-Xu-8	published	8	8	0.0	0.0	3	0.0	0.875	0.586	0.697	0.592	0.599	0.567
+pathway-4split-20	pathway-4split	13	13	0.0	0.0	9	0.0001	0.538	0.578	0.618	0.592	0.58	0.561
+ours-24 (re-derived)	deployed(rebuilt)	24	21	0.0	0.0	17	0.0001	0.417	0.571	0.617	0.596	0.543	0.574

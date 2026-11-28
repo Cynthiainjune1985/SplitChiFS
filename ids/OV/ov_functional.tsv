@@ -1,0 +1,10 @@
+arm	panel	n	mapped	frac_dep_pan	frac_dep_lineage	mean_effect_pan	n_enriched	n_drivers	biological_support	lineage	universe_source	panels_json
+OV	ours-34	34	23	0.0	0.0	-0.023	0	0	0.029	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	Stem7	7	7	0.143	0.143	-0.326	2	0	0.571	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	LASSO-Cox	20	16	0.0	0.0	-0.011	0	0	0.15	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	Univariate-Cox	20	18	0.0	0.0	0.01	6	0	0.35	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	Random-Forest	20	18	0.0	0.0	-0.003	1	0	0.2	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	RFE	20	19	0.0	0.0	-0.029	2	0	0.25	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	FBED	20	17	0.0	0.0	0.007	0	0	0.1	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	SES	20	19	0.0	0.0	-0.006	3	0	0.3	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv
+OV	pathway-4split-20	20	20	0.1	0.1	-0.11	14	0	0.65	Ovary/Fallopian Tube	own (blca_log2tpm.tsv)	ov_panels.json, ov_pathway4split_panel20.tsv

@@ -1,0 +1,12 @@
+arm	panel	n	mapped	frac_dep_pan	frac_dep_lineage	mean_effect_pan	n_enriched	n_drivers	biological_support	lineage	universe_source	panels_json
+STAD	ours-12	12	12	0.0	0.0	0.022	0	0	0.0	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	Consensus9	9	8	0.0	0.0	-0.028	0	0	0.222	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	Robust13	13	13	0.0	0.0	-0.029	0	0	0.0	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	Immune6	6	6	0.167	0.167	-0.192	1	0	0.5	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	LASSO-Cox	20	16	0.0	0.0	0.028	3	0	0.3	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	Univariate-Cox	20	19	0.0	0.0	0.042	0	0	0.1	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	Random-Forest	20	13	0.0	0.0	0.004	2	0	0.3	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	RFE	20	19	0.0	0.0	0.033	1	0	0.15	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	FBED	20	18	0.0	0.0	0.026	0	0	0.15	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	SES	20	17	0.0	0.0	0.032	0	0	0.1	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv
+STAD	pathway-4split-20	5	5	0.0	0.0	-0.091	1	0	0.6	Esophagus/Stomach	own (blca_log2tpm.tsv)	stad_panels.json, stad_pathway4split_panel20.tsv

@@ -1,0 +1,11 @@
+arm	panel	n	mapped	frac_dep_pan	frac_dep_lineage	mean_effect_pan	n_enriched	n_drivers	biological_support	lineage	universe_source	panels_json
+UVM	ours-17	17	12	0.0	0.0	-0.052	1	0	0.176	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	DecisionDx-UM-12	12	12	0.0	0.0	-0.017	1	0	0.167	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	PRAME-only	1	1	0.0	0.0	-0.053	0	0	0.0	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	LASSO-Cox	17	15	0.0	0.0	-0.033	2	0	0.294	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	Univariate-Cox	17	12	0.0	0.0	-0.04	1	0	0.176	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	Random-Forest	17	12	0.0	0.0	-0.016	0	0	0.0	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	RFE	17	15	0.0	0.0	-0.02	2	0	0.294	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	FBED	17	14	0.0	0.0	-0.018	0	0	0.0	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	SES	17	15	0.0	0.0	0.005	1	0	0.176	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv
+UVM	pathway-4split-20	2	2	0.0	0.0	-0.031	0	0	0.5	Eye	own (blca_log2tpm.tsv)	uvm_panels.json, uvm_pathway4split_panel20.tsv

@@ -1,0 +1,11 @@
+panel	n_genes	mapped	mean_effect_pan	frac_dep_pan	frac_commonEss_pan	mean_effect_brain	frac_dep_brain
+ours-20	20	17	-0.113	0.059	0.059	-0.108	0.059
+LASSO-Cox	20	16	0.01	0.0	0.0	0.006	0.0
+Univariate-Cox	20	18	-0.017	0.0	0.0	-0.017	0.0
+Random-Forest	20	18	0.012	0.0	0.0	0.007	0.0
+RFE	20	19	-0.015	0.0	0.0	-0.017	0.0
+FBED	20	15	0.008	0.0	0.0	0.01	0.0
+SES	20	18	-0.006	0.0	0.0	-0.008	0.0
+IRSS-6	6	6	-0.025	0.0	0.0	-0.027	0.0
+LGG-4	4	4	-0.007	0.0	0.0	-0.021	0.0
+MKI67-only	1	1	-0.204	0.0	0.0	-0.191	0.0

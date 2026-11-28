@@ -1,0 +1,3 @@
+panel	n_genes	n_enriched	min_q	n_cancer_pathway_genes	drivers	biological_support	top_pathways
+ours	6	0		3		0.5	
+pathway4split-5	5	0		1		0.2	

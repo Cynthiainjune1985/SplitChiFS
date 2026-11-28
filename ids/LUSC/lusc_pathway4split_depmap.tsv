@@ -1,0 +1,14 @@
+panel	kind	n	mapped	mean_effect_pan	frac_dep_pan	mean_effect_lung	frac_dep_lung
+Boutros-6	published	6	6	-0.352	0.167	-0.353	0.167
+Zhu-15	published	15	13	-0.153	0.077	-0.13	0.0
+pathway-4split-20	pathway-4split	14	14	-0.071	0.071	-0.074	0.071
+Random-Forest	FS-method	20	17	-0.047	0.059	-0.047	0.059
+ours-5	deployed	5	5	0.029	0.0	0.024	0.0
+RFE	FS-method	20	19	-0.015	0.0	-0.018	0.0
+Univariate-Cox	FS-method	20	20	0.001	0.0	-0.002	0.0
+LASSO-Cox	FS-method	20	18	0.015	0.0	0.012	0.0
+SES	FS-method	20	20	-0.007	0.0	-0.01	0.0
+FBED	FS-method	20	18	0.002	0.0	-0.005	0.0
+Chen-5	published	5	5	-0.068	0.0	-0.06	0.0
+Lau-3	published	3	3	0.003	0.0	0.01	0.0
+MKI67-only	published	1	1	-0.204	0.0	-0.189	0.0
