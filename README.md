@@ -190,11 +190,7 @@ scripts (`data_preparation/` and `discovery/<CANCER>/00_*.py`) and
 `discovery/MESO/08_benchmark_signatures.py`, which no driver runs, still name directories of the
 original machine.
 
-## Restricted data
 
-One access-restricted mesothelioma cohort (NCARD, n = 56) was authorised for internal reporting only.
-It is not in this repository (no data, no sample IDs) and underlies no reported number. The guards
-that exclude it are kept in the code on purpose. This audit prints nothing:
 
 ```bash
 grep -rlE 'NCARD[ ,\t;]' inputs output ids
