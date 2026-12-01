@@ -193,7 +193,7 @@ original machine.
 
 
 ```bash
-grep -rlE 'NCARD[ ,\t;]' inputs output ids
+grep -rlE 'GEO[ ,\t;]' inputs output ids
 ```
 
 ## Licence
